@@ -367,19 +367,39 @@
   .kop-dinas { font-size: 17pt; font-weight: 900; letter-spacing: .6px; line-height: 1.15; }
   .kop-alamat { font-size: 9pt; font-weight: bold; margin-top: 2px; }
 
-  .kop-ldl-table { width: 100%; border-collapse: collapse; margin-bottom: 14px; border: none !important; }
+  .kop-ldl-table { width: 100%; border-collapse: collapse; margin-bottom: 16px; border: none !important; }
   .kop-ldl-table td { border: none !important; vertical-align: middle; padding: 0; }
-  .kop-ldl-logo-cell { width: 68px; text-align: center; padding-right: 10px !important; }
-  .kop-ldl-text-cell { border-left: 1.2px solid #777 !important; padding-left: 12px !important; text-align: left; }
-  .kop-ldl-pemda { font-family: 'Times New Roman', Georgia, serif; font-size: 14.5pt; font-weight: 400; letter-spacing: 0.3px; color: #000; line-height: 1.15; }
-  .kop-ldl-dinas { font-family: Arial, Helvetica, sans-serif; font-size: 14pt; font-weight: 700; text-decoration: underline; text-underline-offset: 2px; color: #000; line-height: 1.2; margin: 1px 0 2px; }
-  .kop-ldl-alamat { font-family: Arial, Helvetica, sans-serif; font-size: 8.8pt; font-weight: 400; color: #000; line-height: 1.25; }
+  .kop-ldl-logo-cell { width: 72px; text-align: center; padding-right: 12px !important; }
+  .kop-ldl-text-cell { border-left: 4px solid #8A8F94 !important; padding: 2px 0 2px 14px !important; text-align: left; }
+  .kop-ldl-pemda { font-family: 'Times New Roman', Georgia, serif; font-size: 16.5pt; font-weight: 400; letter-spacing: 0.2px; color: #000; line-height: 1.12; }
+  .kop-ldl-dinas { font-family: Arial, Helvetica, sans-serif; font-size: 15.5pt; font-weight: 700; display: inline-block; border-bottom: 2px solid #000; padding-bottom: 1px; color: #000; line-height: 1.15; margin: 2px 0 3px; }
+  .kop-ldl-alamat { font-family: Arial, Helvetica, sans-serif; font-size: 9.2pt; font-weight: 400; color: #000; line-height: 1.28; }
+  
+  .kwt-date-line { text-align: right; font-size: 10pt; margin: 26px 14px 8px 0; color: #000; }
+  .kwt-sign-table { width: 100%; border-collapse: collapse; table-layout: fixed; font-size: 9.2pt; color: #000; }
+  .kwt-sign-table td { width: 33.33%; border: 1px solid #000; padding: 14px 4px 8px; vertical-align: top; text-align: center; height: 158px; overflow: hidden; }
+  .kwt-sign-cell { display: flex; flex-direction: column; justify-content: space-between; height: 140px; text-align: center; }
+  .kwt-sign-top { line-height: 1.32; color: #000; }
+  .kwt-sign-top.mid { padding-top: 12px; }
+  .kwt-sign-bot { line-height: 1.32; color: #000; }
+  .kwt-sign-name { font-weight: 700; font-size: 8.4pt; letter-spacing: -0.15px; white-space: nowrap; text-decoration: underline; text-underline-offset: 2px; }
+  .kwt-sign-nip { font-weight: 700; font-size: 8.3pt; white-space: nowrap; }
   .bd-print-list { margin-left: 18px; font-size: 9.5pt; line-height: 1.65; }
   .bd-print-item { display: flex; align-items: center; gap: 6px; cursor: pointer; user-select: none; color: #000; }
   .bd-print-item input.bd-native-chk { position: absolute; opacity: 0; width: 0; height: 0; pointer-events: none; }
   .bd-box { display: inline-flex; align-items: center; justify-content: center; width: 13px; height: 13px; border: 1.3px solid #000; border-radius: 2px; font-size: 10px; font-weight: 800; line-height: 1; color: #000; background: #fff; flex-shrink: 0; }
   .bd-print-item:hover .bd-box { border-color: #0067C4; background: #f0f7ff; }
 
+  
+  .kwt-date-line { text-align: right; font-size: 10pt; margin: 26px 14px 8px 0; color: #000; }
+  .kwt-sign-table { width: 100%; border-collapse: collapse; table-layout: fixed; font-size: 9.2pt; color: #000; }
+  .kwt-sign-table td { width: 33.33%; border: 1px solid #000; padding: 14px 4px 8px; vertical-align: top; text-align: center; height: 158px; overflow: hidden; }
+  .kwt-sign-cell { display: flex; flex-direction: column; justify-content: space-between; height: 140px; text-align: center; }
+  .kwt-sign-top { line-height: 1.32; color: #000; }
+  .kwt-sign-top.mid { padding-top: 12px; }
+  .kwt-sign-bot { line-height: 1.32; color: #000; }
+  .kwt-sign-name { font-weight: 700; font-size: 8.4pt; letter-spacing: -0.15px; white-space: nowrap; text-decoration: underline; text-underline-offset: 2px; }
+  .kwt-sign-nip { font-weight: 700; font-size: 8.3pt; white-space: nowrap; }
   .bd-print-list { margin-left: 18px; font-size: 9.5pt; line-height: 1.65; }
   .bd-print-item { display: flex; align-items: center; gap: 6px; cursor: pointer; user-select: none; color: #000; }
   .bd-print-item input.bd-native-chk { position: absolute; opacity: 0; width: 0; height: 0; pointer-events: none; }
@@ -428,547 +448,336 @@
   }
 
   /* =====================================================================
-   * CLEAN MODERN REFERENCE UI THEME (LIGHT & DARK MODE, PRINT-SAFE)
+   * SOFT-3D MODERN DASHBOARD THEME (LIGHT & DARK MODE, PRINT-SAFE)
    * ===================================================================== */
   :root {
-    --ref-blue: #0E4B8A;
-    --ref-blue-dark: #0A3A6B;
-    --ref-blue-soft: #E8F1FA;
-    --ref-canvas: #EDF1F5;
+    --ref-blue: #0B57D0;
+    --ref-blue-deep: #093B8A;
+    --ref-blue-soft: #EAF2FE;
+    --ref-cyan: #00B4D8;
+    --ref-green: #10B981;
+    --ref-canvas: #E9F1FB;
     --ref-surface: #FFFFFF;
-    --ref-border: #E2E8F0;
-    --ref-text: #162436;
+    --ref-text: #10243E;
     --ref-muted: #64748B;
-    --ref-green: #16A34A;
-    --ref-green-soft: #DCFCE7;
   }
 
   body {
-    background: var(--ref-canvas) !important;
-    background-image: none !important;
+    background: linear-gradient(145deg, #E8F0FA 0%, #EEF4FC 50%, #E4EEFA 100%) !important;
     color: var(--ref-text);
   }
   [data-theme="dark"] body {
-    background: #0F172A !important;
-    background-image: none !important;
+    background: linear-gradient(145deg, #091224 0%, #0E1B33 55%, #0A1427 100%) !important;
     color: #E2E8F0;
   }
 
-  /* Login screen — clean calm corporate layout */
-  #loginScreen {
-    background: linear-gradient(145deg, #EDF1F5 0%, #DCE6F2 100%) !important;
-  }
-  [data-theme="dark"] #loginScreen {
-    background: linear-gradient(145deg, #0B1220 0%, #11223E 100%) !important;
-  }
-  .login-card {
-    background: #FFFFFF !important;
-    border-radius: 22px !important;
-    border: 1px solid #E2E8F0 !important;
-    box-shadow: 0 20px 50px rgba(14, 75, 138, 0.12) !important;
-  }
-  [data-theme="dark"] .login-card {
-    background: #1E293B !important;
-    border-color: #334155 !important;
-    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45) !important;
-  }
-  .login-brand h1 { color: var(--ref-blue) !important; background: none !important; }
-  [data-theme="dark"] .login-brand h1 { color: #60A5FA !important; }
-  .login-badge {
-    background: var(--ref-blue-soft) !important;
-    color: var(--ref-blue) !important;
-    border: 1px solid #BFDBFE !important;
-    border-radius: 999px !important;
-  }
-
-  /* Deep blue rounded sidebar with white logo box & white pill active item */
+  /* Crisp elevated 3D white sidebar (dark navy in Dark Mode) */
   .sidebar {
-    background: var(--ref-blue) !important;
-    border-right: none !important;
-    box-shadow: 4px 0 20px rgba(14, 75, 138, 0.12) !important;
-    padding: 16px 12px !important;
-  }
-  [data-theme="dark"] .sidebar {
-    background: #0B2545 !important;
-    border-right: 1px solid rgba(255,255,255,0.06) !important;
-  }
-  .sidebar-brand {
     background: #FFFFFF !important;
-    border-radius: 16px !important;
-    padding: 10px 12px !important;
-    margin-bottom: 18px !important;
-    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
-  }
-  .sidebar-brand h2, .sidebar-brand .brand-name, .sidebar-brand span {
-    color: var(--ref-blue) !important;
-  }
-  .sidebar-brand small, .sidebar-brand .brand-sub {
-    color: #64748B !important;
-  }
-  .sidebar .nav-group-label {
-    color: rgba(255,255,255,0.62) !important;
-    font-size: 10.5px !important;
-    letter-spacing: 0.6px;
-    padding: 12px 12px 5px !important;
-  }
-  .sidebar .nav-item {
-    color: rgba(255,255,255,0.88) !important;
-    border-radius: 999px !important;
-    padding: 9px 14px !important;
-    margin-bottom: 4px !important;
-    font-weight: 500;
-    transition: background 0.18s ease, color 0.18s ease !important;
-  }
-  .sidebar .nav-item svg { stroke: currentColor !important; }
-  .sidebar .nav-item:hover {
-    background: rgba(255,255,255,0.14) !important;
-    color: #FFFFFF !important;
-  }
-  .sidebar .nav-item.active {
-    background: #FFFFFF !important;
-    color: var(--ref-blue) !important;
-    font-weight: 700 !important;
-    box-shadow: 0 4px 12px rgba(0,0,0,0.14) !important;
-  }
-  .sidebar .subnav-item {
-    color: rgba(255,255,255,0.8) !important;
-    border-radius: 999px !important;
-    padding: 7px 14px 7px 24px !important;
-    margin-bottom: 2px !important;
-  }
-  .sidebar .subnav-item:hover { background: rgba(255,255,255,0.12) !important; color: #fff !important; }
-  .sidebar .subnav-item.active {
-    background: rgba(255,255,255,0.22) !important;
-    color: #FFFFFF !important;
-    font-weight: 700 !important;
-  }
-  .sidebar.collapsed .sidebar-brand { padding: 8px !important; justify-content: center; }
-
-  /* Minimalist clean topbar */
-  .topbar {
-    background: #FFFFFF !important;
-    border-bottom: 1px solid #E2E8F0 !important;
-    box-shadow: 0 2px 10px rgba(15, 23, 42, 0.04) !important;
-    border-radius: 0 !important;
-  }
-  [data-theme="dark"] .topbar {
-    background: #1E293B !important;
-    border-bottom-color: #334155 !important;
-  }
-  .topbar .year-select, .topbar .theme-select, .topbar .search-input {
-    border-radius: 999px !important;
-    background: #F4F7FA !important;
-    border: 1px solid #E2E8F0 !important;
-  }
-  [data-theme="dark"] .topbar .year-select, [data-theme="dark"] .topbar .theme-select {
-    background: #0F172A !important;
-    border-color: #334155 !important;
-    color: #E2E8F0 !important;
-  }
-
-  /* Pure white spacious rounded cards */
-  .card, .kpi-card {
-    background: #FFFFFF !important;
-    border-radius: 20px !important;
-    border: 1px solid #E8EDF3 !important;
-    box-shadow: 0 4px 18px rgba(15, 23, 42, 0.045) !important;
-    transition: box-shadow 0.2s ease, transform 0.2s ease !important;
-  }
-  [data-theme="dark"] .card, [data-theme="dark"] .kpi-card {
-    background: #1E293B !important;
-    border-color: #334155 !important;
-    box-shadow: 0 6px 20px rgba(0,0,0,0.28) !important;
-  }
-  .kpi-card:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 10px 26px rgba(14, 75, 138, 0.09) !important;
-  }
-
-  /* Clean pill buttons */
-  .btn {
-    border-radius: 999px !important;
-    font-weight: 600 !important;
-    box-shadow: none !important;
-  }
-  .btn-primary {
-    background: var(--ref-blue) !important;
-    border: 1px solid var(--ref-blue) !important;
-    color: #FFFFFF !important;
-  }
-  .btn-primary:hover {
-    background: var(--ref-blue-dark) !important;
-    transform: translateY(-1px);
-  }
-  .btn-secondary {
-    background: #F1F5F9 !important;
-    color: #1E293B !important;
-    border: 1px solid #E2E8F0 !important;
-  }
-  [data-theme="dark"] .btn-secondary {
-    background: #334155 !important;
-    color: #F1F5F9 !important;
-    border-color: #475569 !important;
-  }
-
-  /* Personal greeting hero & 5-step progress strip */
-  .dash-hero {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 16px;
-    background: #FFFFFF;
-    border: 1px solid #E8EDF3;
-    border-radius: 20px;
-    padding: 20px 24px;
-    margin-bottom: 18px;
-    box-shadow: 0 4px 18px rgba(15, 23, 42, 0.045);
-  }
-  [data-theme="dark"] .dash-hero {
-    background: #1E293B;
-    border-color: #334155;
-  }
-  .dash-hero-greet h2 {
-    margin: 0 0 4px;
-    font-size: 22px;
-    font-weight: 800;
-    color: var(--ref-blue);
-  }
-  [data-theme="dark"] .dash-hero-greet h2 { color: #60A5FA; }
-  .dash-hero-greet p {
-    margin: 0;
-    font-size: 13px;
-    color: var(--ref-muted);
-  }
-  [data-theme="dark"] .dash-hero-greet p { color: #94A3B8; }
-
-  .step-strip {
-    display: flex;
-    gap: 10px;
-    flex-wrap: wrap;
-  }
-  .step-pill {
-    min-width: 92px;
-    background: #F4F7FA;
-    border: 1px solid #E2E8F0;
-    border-radius: 16px;
-    padding: 10px 12px;
-    text-align: center;
-    cursor: pointer;
-    transition: all 0.18s ease;
-    position: relative;
-  }
-  .step-pill:hover { border-color: var(--ref-blue); background: var(--ref-blue-soft); transform: translateY(-1px); }
-  .step-pill.done { background: #FFFFFF; border-color: #BBF7D0; }
-  [data-theme="dark"] .step-pill { background: #0F172A; border-color: #334155; }
-  [data-theme="dark"] .step-pill.done { background: #132920; border-color: #166534; }
-  .step-check {
-    position: absolute;
-    top: -6px;
-    right: -6px;
-    width: 19px;
-    height: 19px;
-    border-radius: 50%;
-    background: var(--ref-green);
-    color: #fff;
-    font-size: 11px;
-    font-weight: 800;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    box-shadow: 0 2px 6px rgba(22,163,74,0.35);
-  }
-  .step-num { font-size: 18px; font-weight: 800; color: var(--ref-blue); line-height: 1.15; }
-  [data-theme="dark"] .step-num { color: #60A5FA; }
-  .step-lbl { font-size: 11px; font-weight: 600; color: var(--ref-muted); margin-top: 2px; }
-
-  .progress-track {
-    width: 100%;
-    height: 7px;
-    background: #E8EDF3;
-    border-radius: 999px;
-    overflow: hidden;
-    margin-top: 10px;
-  }
-  [data-theme="dark"] .progress-track { background: #334155; }
-  .progress-fill {
-    height: 100%;
-    background: var(--ref-blue);
-    border-radius: 999px;
-    transition: width 0.35s ease;
-  }
-
-  /* Clean rounded chart bars */
-  .chart-bar, .bar-fill, .chart-bar-fill {
-    background: linear-gradient(180deg, #2563EB 0%, #0E4B8A 100%) !important;
-    border-radius: 8px 8px 3px 3px !important;
-    box-shadow: none !important;
-  }
-
-  /* Clean table rounding & spacing */
-  .data-table th {
-    background: #F4F7FA !important;
-    color: #475569 !important;
-    font-weight: 700 !important;
-    font-size: 12px !important;
-    border-bottom: 1px solid #E2E8F0 !important;
-  }
-  [data-theme="dark"] .data-table th {
-    background: #0F172A !important;
-    color: #94A3B8 !important;
-    border-bottom-color: #334155 !important;
-  }
-
-  /* Clean focus ring */
-  .form-control:focus, .search-input:focus, .year-select:focus {
-    border-color: var(--ref-blue) !important;
-    box-shadow: 0 0 0 3px rgba(14, 75, 138, 0.14) !important;
-    outline: none;
-  }
-
-  
-  .dash-grid-2col {
-    display: grid;
-    grid-template-columns: minmax(0, 1.85fr) minmax(270px, 1fr);
-    gap: 18px;
-    align-items: start;
-  }
-  .dash-mini-grid {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 14px;
-    margin-bottom: 18px;
-  }
-  .dash-rail-card {
-    background: #FFFFFF;
-    border: 1px solid #E8EDF3;
-    border-radius: 20px;
-    padding: 18px 20px;
-    box-shadow: 0 4px 18px rgba(15, 23, 42, 0.045);
-    margin-bottom: 18px;
-  }
-  [data-theme="dark"] .dash-rail-card {
-    background: #1E293B;
-    border-color: #334155;
-  }
-  .dash-rail-title {
-    font-size: 14.5px;
-    font-weight: 700;
-    color: var(--ref-text);
-    margin: 0 0 14px;
-  }
-  [data-theme="dark"] .dash-rail-title { color: #F1F5F9; }
-  .doc-step-list {
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-  }
-  .doc-step-row {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-    background: #F4F7FA;
-    border: 1px solid #E8EDF3;
-    border-radius: 14px;
-    padding: 10px 12px;
-    cursor: pointer;
-    transition: all 0.16s ease;
-  }
-  .doc-step-row:hover { border-color: var(--ref-blue); background: var(--ref-blue-soft); }
-  [data-theme="dark"] .doc-step-row { background: #0F172A; border-color: #334155; }
-  .doc-step-idx {
-    width: 26px; height: 26px;
-    border-radius: 50%;
-    background: #E2E8F0;
-    color: #334155;
-    font-size: 12px;
-    font-weight: 700;
-    display: flex; align-items: center; justify-content: center;
-    flex-shrink: 0;
-  }
-  .doc-step-idx.ok { background: var(--ref-green); color: #fff; }
-  .doc-step-info { flex: 1; min-width: 0; }
-  .doc-step-name { font-size: 12.8px; font-weight: 700; color: var(--ref-text); }
-  [data-theme="dark"] .doc-step-name { color: #E2E8F0; }
-  .doc-step-meta { font-size: 11px; color: var(--ref-muted); margin-top: 1px; }
-  .doc-step-cnt { font-size: 13px; font-weight: 800; color: var(--ref-blue); }
-  [data-theme="dark"] .doc-step-cnt { color: #60A5FA; }
-  .pay-total-box {
-    background: var(--ref-blue-soft);
-    border-radius: 14px;
-    padding: 14px 16px;
-    margin-bottom: 12px;
-  }
-  [data-theme="dark"] .pay-total-box { background: rgba(14, 75, 138, 0.28); }
-  .pay-total-lbl { font-size: 11.5px; font-weight: 600; color: var(--ref-muted); }
-  .pay-total-val { font-size: 21px; font-weight: 800; color: var(--ref-blue); margin-top: 2px; }
-  [data-theme="dark"] .pay-total-val { color: #60A5FA; }
-  .pay-pills { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 10px; }
-  .pay-pill {
-    flex: 1;
-    min-width: 105px;
-    border-radius: 999px;
-    padding: 6px 12px;
-    font-size: 12px;
-    font-weight: 700;
-    text-align: center;
-  }
-  .pay-pill.lunas { background: #DCFCE7; color: #166534; }
-  .pay-pill.belum { background: #FEF3C7; color: #92400E; }
-  [data-theme="dark"] .pay-pill.lunas { background: #14532D; color: #BBF7D0; }
-  [data-theme="dark"] .pay-pill.belum { background: #78350F; color: #FDE68A; }
-  @media (max-width: 1024px) {
-    .dash-grid-2col { grid-template-columns: 1fr; }
-  }
-  @media (max-width: 600px) {
-    .dash-mini-grid { grid-template-columns: 1fr; }
-  }
-
-  
-  /* =====================================================================
-   * SIDEBAR OVERLAP, SCROLLBAR & COLLAPSED ICON-RAIL FIX
-   * ===================================================================== */
-  .sidebar {
+    border-right: 1px solid rgba(11, 87, 208, 0.08) !important;
+    box-shadow: 6px 0 28px rgba(15, 52, 112, 0.08) !important;
     scrollbar-width: none !important;
     -ms-overflow-style: none !important;
     overflow-x: hidden !important;
+    padding: 16px 12px !important;
   }
-  .sidebar::-webkit-scrollbar {
-    display: none !important;
-    width: 0 !important;
-    height: 0 !important;
+  .sidebar::-webkit-scrollbar { display: none !important; width: 0 !important; }
+  [data-theme="dark"] .sidebar {
+    background: #101C32 !important;
+    border-right-color: rgba(255,255,255,0.06) !important;
+    box-shadow: 6px 0 28px rgba(0,0,0,0.35) !important;
   }
   .sidebar-header {
     display: flex !important;
     align-items: center !important;
     justify-content: space-between !important;
     gap: 8px !important;
-    padding: 12px 10px 14px !important;
-    border-bottom: 1px solid rgba(255, 255, 255, 0.16) !important;
-    margin-bottom: 10px !important;
+    padding: 10px 8px 14px !important;
+    border-bottom: 1px solid #E8EFF8 !important;
+    margin-bottom: 12px !important;
   }
-  .brand-wrap {
-    display: flex !important;
-    align-items: center !important;
-    gap: 10px !important;
-    min-width: 0 !important;
-  }
+  [data-theme="dark"] .sidebar-header { border-bottom-color: #1E2E4A !important; }
+  .brand-wrap { display: flex !important; align-items: center !important; gap: 10px !important; min-width: 0 !important; }
+  .brand-title { color: var(--ref-blue) !important; font-weight: 800 !important; }
+  [data-theme="dark"] .brand-title { color: #60A5FA !important; }
+  .brand-sub { color: #64748B !important; }
   #sidebarLogoBox {
-    background: #FFFFFF !important;
-    border-radius: 10px !important;
-    padding: 3px !important;
-    display: flex !important;
-    align-items: center !important;
-    justify-content: center !important;
-    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.16) !important;
+    background: #F4F8FE !important;
+    border-radius: 12px !important;
+    padding: 4px !important;
+    display: flex !important; align-items: center !important; justify-content: center !important;
+    box-shadow: 0 4px 12px rgba(11, 87, 208, 0.14), inset 0 1px 0 #FFFFFF !important;
     flex-shrink: 0 !important;
   }
-  #sidebarLogoBox img {
-    max-width: 100% !important;
-    max-height: 100% !important;
-    object-fit: contain !important;
-    display: block !important;
-  }
+  #sidebarLogoBox img { max-width: 100% !important; max-height: 100% !important; object-fit: contain !important; display: block !important; }
   .collapse-btn {
-    width: 34px !important;
-    height: 34px !important;
-    min-width: 34px !important;
+    width: 34px !important; height: 34px !important; min-width: 34px !important;
     border-radius: 10px !important;
-    border: 1px solid rgba(255, 255, 255, 0.24) !important;
-    background: rgba(255, 255, 255, 0.12) !important;
-    color: #FFFFFF !important;
-    display: inline-flex !important;
-    align-items: center !important;
-    justify-content: center !important;
-    cursor: pointer !important;
-    font-size: 16px !important;
-    line-height: 1 !important;
-    padding: 0 !important;
-    transition: background 0.16s ease !important;
+    border: 1px solid #DCE7F5 !important;
+    background: #F4F8FE !important;
+    color: var(--ref-blue) !important;
+    display: inline-flex !important; align-items: center !important; justify-content: center !important;
+    cursor: pointer !important; font-size: 16px !important; padding: 0 !important;
+    box-shadow: 0 2px 8px rgba(11, 87, 208, 0.08) !important;
   }
-  .collapse-btn:hover {
-    background: rgba(255, 255, 255, 0.24) !important;
+  [data-theme="dark"] .collapse-btn { background: #1A2B48 !important; border-color: #2A3F63 !important; color: #93C5FD !important; }
+  .collapse-btn:hover { background: var(--ref-blue-soft) !important; }
+
+  .sidebar .nav-group-label { color: #94A3B8 !important; font-size: 10.5px !important; letter-spacing: 0.6px; padding: 12px 12px 4px !important; }
+  .sidebar .nav-item {
+    color: #52647D !important;
+    border-radius: 13px !important;
+    padding: 9px 12px !important;
+    margin-bottom: 4px !important;
+    font-weight: 600 !important;
+    transition: all 0.2s cubic-bezier(0.22, 1, 0.36, 1) !important;
+  }
+  [data-theme="dark"] .sidebar .nav-item { color: #94A3B8 !important; }
+  .sidebar .nav-item svg { stroke: currentColor !important; }
+  .sidebar .nav-item:hover {
+    background: #F0F6FE !important;
+    color: var(--ref-blue) !important;
+    transform: translateX(3px);
+  }
+  [data-theme="dark"] .sidebar .nav-item:hover { background: #1A2B48 !important; color: #93C5FD !important; }
+  .sidebar .nav-item.active {
+    background: linear-gradient(135deg, #0B57D0 0%, #1E7AF5 100%) !important;
+    color: #FFFFFF !important;
+    box-shadow: 0 8px 20px rgba(11, 87, 208, 0.32), inset 0 1px 0 rgba(255,255,255,0.38) !important;
+  }
+  .sidebar .nav-item.active::after { display: none !important; content: none !important; }
+  .sidebar .nav-item.parent-open:not(.active) {
+    background: #EAF2FE !important;
+    color: var(--ref-blue) !important;
+  }
+  [data-theme="dark"] .sidebar .nav-item.parent-open:not(.active) { background: #1A2B48 !important; color: #60A5FA !important; }
+  .sidebar .subnav-item { color: #52647D !important; border-radius: 10px !important; padding: 7px 14px 7px 26px !important; }
+  .sidebar .subnav-item:hover { background: #F0F6FE !important; color: var(--ref-blue) !important; }
+  .sidebar .subnav-item.active { background: #E3EEFE !important; color: var(--ref-blue) !important; font-weight: 700 !important; }
+  [data-theme="dark"] .sidebar .subnav-item { color: #94A3B8 !important; }
+  [data-theme="dark"] .sidebar .subnav-item.active { background: #1E3A63 !important; color: #FFFFFF !important; }
+
+  /* Collapsed icon rail — ZERO overlap, dead-center icons */
+  .sidebar.collapsed { width: 74px !important; padding: 14px 8px !important; }
+  .sidebar.collapsed .sidebar-header { flex-direction: column !important; align-items: center !important; gap: 10px !important; padding: 4px 0 14px !important; margin: 0 0 10px !important; }
+  .sidebar.collapsed .brand-wrap { justify-content: center !important; gap: 0 !important; }
+  .sidebar.collapsed #sidebarLogoBox { width: 42px !important; height: 46px !important; }
+  .sidebar.collapsed #sidebarNav { display: flex !important; flex-direction: column !important; align-items: center !important; gap: 4px !important; width: 100% !important; }
+  .sidebar.collapsed .nav-item { width: 44px !important; height: 44px !important; min-width: 44px !important; padding: 0 !important; margin: 0 auto !important; gap: 0 !important; border-radius: 14px !important; display: flex !important; align-items: center !important; justify-content: center !important; }
+  .sidebar.collapsed .nav-item svg { width: 20px !important; height: 20px !important; margin: 0 !important; display: block !important; }
+  .sidebar.collapsed .sidebar-footer { display: flex !important; flex-direction: column !important; align-items: center !important; padding: 10px 0 4px !important; width: 100% !important; }
+  .sidebar.collapsed .sidebar-footer .btn { width: 44px !important; height: 44px !important; padding: 0 !important; border-radius: 14px !important; display: flex !important; align-items: center !important; justify-content: center !important; }
+
+  /* Clean soft-3D topbar */
+  .topbar {
+    background: rgba(255,255,255,0.86) !important;
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(11, 87, 208, 0.08) !important;
+    box-shadow: 0 4px 20px rgba(15, 52, 112, 0.05) !important;
+  }
+  [data-theme="dark"] .topbar { background: rgba(16, 28, 50, 0.86) !important; border-bottom-color: rgba(255,255,255,0.06) !important; }
+  .topbar .year-select, .topbar .theme-select, .topbar .search-input {
+    border-radius: 999px !important; background: #F4F8FE !important; border: 1px solid #DCE7F5 !important;
+  }
+  [data-theme="dark"] .topbar .year-select, [data-theme="dark"] .topbar .theme-select {
+    background: #0B1528 !important; border-color: #24385B !important; color: #E2E8F0 !important;
   }
 
-  /* Collapsed icon-only rail: perfectly centered, ZERO overlap */
-  .sidebar.collapsed {
-    width: 72px !important;
-    padding: 12px 8px !important;
-  }
-  .sidebar.collapsed .sidebar-header {
-    flex-direction: column !important;
-    justify-content: center !important;
-    align-items: center !important;
-    gap: 10px !important;
-    padding: 6px 0 14px !important;
-    margin: 0 0 10px !important;
-    width: 100% !important;
-  }
-  .sidebar.collapsed .brand-wrap {
-    justify-content: center !important;
-    gap: 0 !important;
-  }
-  .sidebar.collapsed #sidebarLogoBox {
-    width: 40px !important;
-    height: 44px !important;
-  }
-  .sidebar.collapsed #sidebarNav {
-    display: flex !important;
-    flex-direction: column !important;
-    align-items: center !important;
-    width: 100% !important;
-    gap: 4px !important;
-  }
-  .sidebar.collapsed .nav-item {
-    width: 42px !important;
-    height: 42px !important;
-    min-width: 42px !important;
-    padding: 0 !important;
-    margin: 0 auto !important;
-    border-radius: 12px !important;
-    display: flex !important;
-    align-items: center !important;
-    justify-content: center !important;
-    flex-shrink: 0 !important;
-  }
-  .sidebar.collapsed .nav-item svg {
-    width: 20px !important;
-    height: 20px !important;
-    margin: 0 !important;
-    display: block !important;
-  }
-  .sidebar .nav-item.parent-open:not(.active) {
-    background: rgba(255, 255, 255, 0.16) !important;
-    color: #FFFFFF !important;
-    border: 1px solid rgba(255, 255, 255, 0.28) !important;
-  }
-  .sidebar.collapsed .nav-item {
-    gap: 0 !important;
-  }
-  .sidebar.collapsed .nav-item.active {
+  /* Elevated Soft-3D White Cards */
+  .card, .kpi-card, .dash-rail-card {
     background: #FFFFFF !important;
-    color: #0E4B8A !important;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.18) !important;
+    border-radius: 22px !important;
+    border: 1px solid rgba(255, 255, 255, 0.9) !important;
+    box-shadow:
+      0 14px 32px rgba(15, 52, 112, 0.08),
+      0 3px 8px rgba(15, 52, 112, 0.04),
+      inset 0 1px 0 #FFFFFF !important;
+    transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.25s ease !important;
   }
-  .sidebar.collapsed .nav-item.active::after {
-    display: none !important;
-    content: none !important;
+  [data-theme="dark"] .card, [data-theme="dark"] .kpi-card, [data-theme="dark"] .dash-rail-card {
+    background: #13213B !important;
+    border-color: rgba(96, 165, 250, 0.14) !important;
+    box-shadow: 0 16px 36px rgba(0, 0, 0, 0.38), inset 0 1px 0 rgba(255,255,255,0.06) !important;
   }
-  .sidebar.collapsed .sidebar-footer {
-    display: flex !important;
-    flex-direction: column !important;
-    align-items: center !important;
-    padding: 10px 0 4px !important;
-    width: 100% !important;
+  .kpi-card:hover {
+    transform: perspective(900px) translateY(-4px) rotateX(1.5deg);
+    box-shadow: 0 22px 42px rgba(11, 87, 208, 0.14), 0 4px 12px rgba(11, 87, 208, 0.06) !important;
   }
-  .sidebar.collapsed .sidebar-footer .btn {
-    width: 42px !important;
-    height: 42px !important;
-    padding: 0 !important;
-    border-radius: 12px !important;
-    display: flex !important;
-    align-items: center !important;
-    justify-content: center !important;
+  .kpi-icon {
+    border-radius: 14px !important;
+    background: linear-gradient(135deg, #0B57D0 0%, #2B87FF 100%) !important;
+    color: #FFFFFF !important;
+    box-shadow: 0 8px 18px rgba(11, 87, 208, 0.32), inset 0 1px 0 rgba(255,255,255,0.45) !important;
+  }
+  .kpi-icon.cyan { background: linear-gradient(135deg, #0096C7 0%, #00B4D8 100%) !important; box-shadow: 0 8px 18px rgba(0, 180, 216, 0.32) !important; }
+  .kpi-icon.gold { background: linear-gradient(135deg, #F59E0B 0%, #FBBF24 100%) !important; box-shadow: 0 8px 18px rgba(245, 158, 11, 0.3) !important; }
+  .kpi-icon.green { background: linear-gradient(135deg, #059669 0%, #10B981 100%) !important; box-shadow: 0 8px 18px rgba(16, 185, 129, 0.32) !important; }
+
+  /* 3D Tactile Buttons */
+  .btn { border-radius: 999px !important; font-weight: 700 !important; transition: transform 0.16s ease, box-shadow 0.16s ease !important; }
+  .btn-primary {
+    background: linear-gradient(135deg, #0B57D0 0%, #1E7AF5 100%) !important;
+    border: none !important; color: #FFFFFF !important;
+    box-shadow: 0 6px 16px rgba(11, 87, 208, 0.32), inset 0 1px 0 rgba(255,255,255,0.38) !important;
+  }
+  .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 10px 22px rgba(11, 87, 208, 0.4) !important; }
+  .btn-secondary {
+    background: #F4F8FE !important; color: #1E3A5F !important; border: 1px solid #DCE7F5 !important;
+    box-shadow: 0 3px 10px rgba(15, 52, 112, 0.05), inset 0 1px 0 #FFFFFF !important;
+  }
+  [data-theme="dark"] .btn-secondary { background: #1D3050 !important; color: #E2E8F0 !important; border-color: #2E466E !important; }
+
+  /* Login screen Soft-3D */
+  #loginScreen { background: linear-gradient(135deg, #DCE9FA 0%, #EFF5FC 50%, #D6E6FB 100%) !important; }
+  [data-theme="dark"] #loginScreen { background: linear-gradient(135deg, #081224 0%, #0E2346 100%) !important; }
+  .login-card {
+    background: #FFFFFF !important; border-radius: 26px !important; border: 1px solid #FFFFFF !important;
+    box-shadow: 0 28px 64px rgba(11, 60, 140, 0.16), inset 0 1px 0 #FFFFFF !important;
+  }
+  [data-theme="dark"] .login-card { background: #13213B !important; border-color: rgba(96,165,250,0.2) !important; }
+  .login-brand h1 { color: var(--ref-blue) !important; }
+  [data-theme="dark"] .login-brand h1 { color: #60A5FA !important; }
+  .login-badge { background: var(--ref-blue-soft) !important; color: var(--ref-blue) !important; border: 1px solid #C8DDFB !important; border-radius: 999px !important; }
+
+  /* Dashboard 3D Hero Row (Gradient Greeting + Deep Navy Stat Card) */
+  .dash-grid-2col { display: grid; grid-template-columns: minmax(0, 1.9fr) minmax(280px, 1fr); gap: 20px; align-items: start; }
+  .dash-hero-row { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(210px, 1fr); gap: 18px; margin-bottom: 20px; }
+  .hero-grad-card {
+    border-radius: 24px;
+    padding: 24px 26px;
+    color: #FFFFFF;
+    background: linear-gradient(125deg, #10B981 0%, #00A6E0 48%, #0B57D0 100%);
+    box-shadow: 0 18px 38px rgba(11, 87, 208, 0.28), inset 0 1px 0 rgba(255,255,255,0.45);
+    display: flex; flex-direction: column; justify-content: space-between;
+    position: relative; overflow: hidden;
+    transform-style: preserve-3d;
+    transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.25s ease;
+  }
+  .hero-grad-card::after {
+    content: ""; position: absolute; width: 200px; height: 200px; border-radius: 50%;
+    right: -45px; top: -55px; background: radial-gradient(circle, rgba(255,255,255,0.28), transparent 70%); pointer-events: none;
+  }
+  .hero-grad-card:hover { transform: perspective(900px) translateY(-4px) rotateX(1.5deg); }
+  .hero-grad-card h2 { margin: 0 0 6px; font-size: 22px; font-weight: 800; color: #FFFFFF; }
+  .hero-grad-card p { margin: 0 0 14px; font-size: 13px; color: rgba(255,255,255,0.92); line-height: 1.45; }
+  .hero-status-pill {
+    display: inline-flex; align-items: center; gap: 6px; width: fit-content;
+    background: rgba(255,255,255,0.22); backdrop-filter: blur(8px);
+    border: 1px solid rgba(255,255,255,0.38); border-radius: 999px;
+    padding: 5px 12px; font-size: 12px; font-weight: 700; color: #FFFFFF;
+  }
+
+  .hero-navy-card {
+    border-radius: 24px;
+    padding: 22px 24px;
+    color: #FFFFFF;
+    background: linear-gradient(145deg, #0A46A4 0%, #072F73 100%);
+    box-shadow: 0 18px 38px rgba(7, 47, 115, 0.32), inset 0 1px 0 rgba(255,255,255,0.25);
+    display: flex; flex-direction: column; justify-content: space-between;
+    transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  .hero-navy-card:hover { transform: perspective(900px) translateY(-4px) rotateX(1.5deg); }
+  .hero-navy-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
+  .hero-navy-lbl { font-size: 13px; font-weight: 600; color: rgba(255,255,255,0.85); }
+  .hero-navy-val { font-size: 32px; font-weight: 900; color: #FFFFFF; line-height: 1.05; }
+  .hero-navy-sub { font-size: 12px; font-weight: 700; color: #34D399; margin-top: 6px; }
+
+  /* 2x2 Mini Cards + Green Promo/Status Card Row */
+  .dash-bottom-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)) minmax(190px, 1fr); gap: 14px; margin-bottom: 20px; }
+  .dash-mini-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-bottom: 18px; }
+  .green-promo-card {
+    border-radius: 22px; padding: 18px; color: #FFFFFF;
+    background: linear-gradient(145deg, #10B981 0%, #059669 100%);
+    box-shadow: 0 16px 32px rgba(16, 185, 129, 0.28), inset 0 1px 0 rgba(255,255,255,0.4);
+    display: flex; flex-direction: column; justify-content: space-between; gap: 10px;
+  }
+  .green-promo-card h4 { margin: 0; font-size: 15px; font-weight: 800; color: #FFFFFF; }
+  .green-promo-card p { margin: 0; font-size: 12px; color: rgba(255,255,255,0.92); line-height: 1.4; }
+  .green-promo-btn {
+    border: none; border-radius: 999px; background: #0B57D0; color: #FFFFFF;
+    padding: 8px 14px; font-size: 12px; font-weight: 700; cursor: pointer;
+    box-shadow: 0 6px 14px rgba(11, 87, 208, 0.35); width: fit-content;
+  }
+  .green-promo-btn:hover { background: #0943A1; }
+
+  /* Right Rail Active Highlight Card (like "Upcoming" in inspiration) */
+  .dash-rail-card { padding: 20px; margin-bottom: 18px; }
+  .dash-rail-title { font-size: 14.5px; font-weight: 800; color: var(--ref-text); margin: 0 0 14px; }
+  [data-theme="dark"] .dash-rail-title { color: #F1F5F9; }
+  .rail-profile-head { display: flex; align-items: center; gap: 12px; margin-bottom: 16px; }
+  .rail-avatar {
+    width: 44px; height: 44px; border-radius: 14px;
+    background: linear-gradient(135deg, #0B57D0, #00B4D8);
+    color: #fff; font-weight: 800; font-size: 16px;
+    display: flex; align-items: center; justify-content: center;
+    box-shadow: 0 8px 16px rgba(11, 87, 208, 0.25); flex-shrink: 0;
+  }
+  .rail-mini-stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; text-align: center; padding-top: 12px; border-top: 1px solid #EEF2F8; }
+  [data-theme="dark"] .rail-mini-stats { border-top-color: #1F3252; }
+  .rail-mini-stats small { display: block; font-size: 10px; color: var(--ref-muted); font-weight: 600; }
+  .rail-mini-stats b { font-size: 15px; font-weight: 800; color: var(--ref-text); }
+  [data-theme="dark"] .rail-mini-stats b { color: #F1F5F9; }
+
+  .doc-step-list { display: flex; flex-direction: column; gap: 10px; }
+  .doc-step-row {
+    display: flex; align-items: center; gap: 12px;
+    background: #F4F8FE; border: 1px solid #E5EEF9; border-radius: 16px; padding: 11px 13px;
+    cursor: pointer; transition: all 0.2s ease;
+  }
+  .doc-step-row:hover { transform: translateY(-2px); box-shadow: 0 8px 18px rgba(11, 87, 208, 0.1); }
+  .doc-step-row.featured {
+    background: linear-gradient(135deg, #0A4AA8 0%, #073275 100%) !important;
+    border-color: transparent !important; color: #FFFFFF !important;
+    box-shadow: 0 12px 24px rgba(7, 50, 117, 0.28) !important;
+  }
+  .doc-step-row.featured .doc-step-name, .doc-step-row.featured .doc-step-cnt { color: #FFFFFF !important; }
+  .doc-step-row.featured .doc-step-meta { color: rgba(255,255,255,0.82) !important; }
+  [data-theme="dark"] .doc-step-row { background: #0E1B33; border-color: #203456; }
+  .doc-step-idx {
+    width: 28px; height: 28px; border-radius: 10px; background: #DCE7F5; color: #0B57D0;
+    font-size: 12px; font-weight: 800; display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+  }
+  .doc-step-idx.ok { background: #10B981; color: #FFFFFF; box-shadow: 0 4px 10px rgba(16, 185, 129, 0.35); }
+  .doc-step-row.featured .doc-step-idx { background: rgba(255,255,255,0.2); color: #FFFFFF; }
+  .doc-step-info { flex: 1; min-width: 0; }
+  .doc-step-name { font-size: 12.8px; font-weight: 700; color: var(--ref-text); }
+  [data-theme="dark"] .doc-step-name { color: #E2E8F0; }
+  .doc-step-meta { font-size: 11px; color: var(--ref-muted); }
+  .doc-step-cnt { font-size: 15px; font-weight: 800; color: var(--ref-blue); }
+  [data-theme="dark"] .doc-step-cnt { color: #60A5FA; }
+
+  .progress-track { width: 100%; height: 7px; background: #E6EFFA; border-radius: 999px; overflow: hidden; margin-top: 10px; }
+  [data-theme="dark"] .progress-track { background: #203456; }
+  .progress-fill { height: 100%; background: linear-gradient(90deg, #0B57D0, #00B4D8); border-radius: 999px; transition: width 0.35s ease; }
+
+  .pay-total-box { background: #EAF2FE; border-radius: 16px; padding: 14px 16px; margin-bottom: 12px; }
+  [data-theme="dark"] .pay-total-box { background: rgba(11, 87, 208, 0.25); }
+  .pay-total-lbl { font-size: 11.5px; font-weight: 600; color: var(--ref-muted); }
+  .pay-total-val { font-size: 21px; font-weight: 800; color: var(--ref-blue); margin-top: 2px; }
+  [data-theme="dark"] .pay-total-val { color: #60A5FA; }
+  .pay-pills { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 10px; }
+  .pay-pill { flex: 1; min-width: 100px; border-radius: 999px; padding: 6px 12px; font-size: 12px; font-weight: 700; text-align: center; }
+  .pay-pill.lunas { background: #DCFCE7; color: #166534; }
+  .pay-pill.belum { background: #FEF3C7; color: #92400E; }
+
+  /* Glossy 3D blue chart bars */
+  .chart-bar, .bar-fill, .chart-bar-fill {
+    background: linear-gradient(180deg, #2B87FF 0%, #0B57D0 100%) !important;
+    border-radius: 10px 10px 4px 4px !important;
+    box-shadow: 0 6px 14px rgba(11, 87, 208, 0.25), inset 0 1px 0 rgba(255,255,255,0.5) !important;
+  }
+
+  .data-table th { background: #F4F8FE !important; color: #475569 !important; border-bottom: 1px solid #E2EBF6 !important; }
+  [data-theme="dark"] .data-table th { background: #0E1B33 !important; color: #94A3B8 !important; border-bottom-color: #203456 !important; }
+  .form-control:focus, .search-input:focus, .year-select:focus { border-color: var(--ref-blue) !important; box-shadow: 0 0 0 3px rgba(11, 87, 208, 0.16) !important; outline: none; }
+
+  @media (max-width: 1080px) {
+    .dash-grid-2col { grid-template-columns: 1fr; }
+    .dash-hero-row { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 680px) {
+    .dash-mini-grid { grid-template-columns: 1fr; }
   }
 
   /* Keep print preview & official printouts 100% flat white/black */
@@ -981,6 +790,339 @@
   @media print {
     body { background: #fff !important; background-image: none !important; }
   }
+
+  /* =====================================================================
+   * NEOMORPHIC SOFT-3D LOGIN SCREEN
+   * ===================================================================== */
+  .sr-only {
+    position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+    overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0;
+  }
+  #loginScreen {
+    position: relative !important;
+    min-height: 100vh !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    padding: 36px 20px !important;
+    overflow: hidden !important;
+    background: radial-gradient(circle at 22% 18%, #F6FAFF 0%, #EAF1FB 52%, #DCE8FA 100%) !important;
+    transition: background 0.35s ease;
+  }
+  [data-theme="dark"] #loginScreen {
+    background: radial-gradient(circle at 22% 18%, #162849 0%, #0D1B33 52%, #071020 100%) !important;
+  }
+
+  /* Decorative floating 3D circles / orbs */
+  .login-orb {
+    position: absolute;
+    border-radius: 50%;
+    pointer-events: none;
+    z-index: 0;
+  }
+  .login-orb.o1 {
+    width: 300px; height: 300px; top: -115px; left: -115px;
+    background: radial-gradient(circle at 32% 30%, #FFFFFF 0%, #D9E6FA 58%, #9BC0F9 100%);
+    box-shadow: 0 24px 60px rgba(37, 99, 235, 0.2), inset -12px -12px 28px rgba(59, 130, 246, 0.32), inset 8px 8px 20px rgba(255,255,255,0.95);
+    border: 2px solid rgba(255,255,255,0.85);
+  }
+  .login-orb.o2 {
+    width: 150px; height: 150px; top: 19%; right: -58px;
+    background: radial-gradient(circle at 30% 28%, #EFF6FF 0%, #BBD4FC 55%, #8CB8FA 100%);
+    box-shadow: -14px 20px 36px rgba(59, 130, 246, 0.22), inset -8px -10px 18px rgba(37, 99, 235, 0.25), inset 6px 6px 14px rgba(255,255,255,0.92);
+    border: 1.5px solid rgba(255,255,255,0.75);
+  }
+  .login-orb.o3 {
+    width: 240px; height: 240px; bottom: -110px; left: -90px;
+    background: radial-gradient(circle at 38% 28%, #F4F8FF 0%, #C7DCFC 58%, #96BDF8 100%);
+    box-shadow: 14px -12px 44px rgba(37, 99, 235, 0.16), inset -10px -8px 22px rgba(59,130,246,0.22), inset 8px 8px 18px rgba(255,255,255,0.9);
+    border: 2px solid rgba(255,255,255,0.78);
+  }
+  .login-orb.o4 {
+    width: 280px; height: 280px; bottom: -135px; right: -110px;
+    background: radial-gradient(circle at 35% 30%, #F2F7FF 0%, #D3E3FA 60%, #ABC9F7 100%);
+    box-shadow: -16px -14px 48px rgba(37, 99, 235, 0.16), inset -10px -10px 24px rgba(59,130,246,0.22), inset 8px 8px 20px rgba(255,255,255,0.92);
+    border: 2px solid rgba(255,255,255,0.8);
+  }
+  [data-theme="dark"] .login-orb.o1 {
+    background: radial-gradient(circle at 32% 30%, #2B4C85 0%, #15294A 62%, #0C182D 100%);
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.52), inset -10px -10px 24px rgba(59,130,246,0.28), inset 6px 6px 16px rgba(147,197,253,0.22);
+    border-color: rgba(96,165,250,0.22);
+  }
+  [data-theme="dark"] .login-orb.o2 {
+    background: radial-gradient(circle at 30% 28%, #2E5291 0%, #183059 60%, #0D1B36 100%);
+    box-shadow: -14px 20px 36px rgba(0,0,0,0.45), inset -6px -8px 18px rgba(59,130,246,0.28), inset 5px 5px 12px rgba(147,197,253,0.24);
+    border-color: rgba(96,165,250,0.22);
+  }
+  [data-theme="dark"] .login-orb.o3,
+  [data-theme="dark"] .login-orb.o4 {
+    background: radial-gradient(circle at 35% 30%, #244070 0%, #122340 62%, #091326 100%);
+    box-shadow: 0 18px 46px rgba(0,0,0,0.48), inset -8px -8px 20px rgba(59,130,246,0.2), inset 6px 6px 14px rgba(147,197,253,0.16);
+    border-color: rgba(96,165,250,0.18);
+  }
+
+  /* Floating Top-Right Theme Toggle Button */
+  .login-theme-btn {
+    position: fixed;
+    top: 22px; right: 24px;
+    width: 48px; height: 48px;
+    border-radius: 16px;
+    border: 1px solid rgba(255,255,255,0.9);
+    background: linear-gradient(145deg, #F6FAFF, #E3ECF8);
+    color: #0F2342;
+    display: flex; align-items: center; justify-content: center;
+    cursor: pointer;
+    z-index: 20;
+    box-shadow: 7px 7px 16px #C8D6EA, -7px -7px 16px #FFFFFF, inset 0 1px 0 #FFFFFF;
+    transition: transform 0.18s ease, box-shadow 0.2s ease, background 0.25s ease, color 0.25s ease;
+  }
+  .login-theme-btn:hover { transform: translateY(-2px); color: #1D6DF2; }
+  .login-theme-btn:active { transform: translateY(0); box-shadow: inset 4px 4px 9px #C8D6EA, inset -4px -4px 9px #FFFFFF; }
+  [data-theme="dark"] .login-theme-btn {
+    background: linear-gradient(145deg, #1A2D4F, #111F38);
+    color: #FCD34D;
+    border-color: rgba(96,165,250,0.25);
+    box-shadow: 7px 7px 16px #060D1B, -5px -5px 14px rgba(59,130,246,0.12), inset 0 1px 0 rgba(147,197,253,0.18);
+  }
+
+  /* Main Soft-3D Neomorphic Card */
+  .login-card {
+    position: relative;
+    z-index: 5;
+    width: 100%;
+    max-width: 430px !important;
+    padding: 36px 32px 28px !important;
+    border-radius: 34px !important;
+    background: linear-gradient(160deg, rgba(248,251,255,0.88) 0%, rgba(233,241,252,0.82) 100%) !important;
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    border: 1.5px solid rgba(255,255,255,0.92) !important;
+    box-shadow: 22px 26px 54px rgba(15, 48, 108, 0.16), -14px -14px 36px rgba(255, 255, 255, 0.92), inset 0 2px 0 rgba(255,255,255,0.95) !important;
+    color: #0F2342 !important;
+  }
+  [data-theme="dark"] .login-card {
+    background: linear-gradient(160deg, rgba(20,35,64,0.88) 0%, rgba(12,24,46,0.88) 100%) !important;
+    border-color: rgba(96,165,250,0.2) !important;
+    box-shadow: 22px 26px 56px rgba(0,0,0,0.55), -10px -10px 28px rgba(37,99,235,0.08), inset 0 1px 0 rgba(147,197,253,0.14) !important;
+    color: #E6EEF8 !important;
+  }
+
+  /* Raised Squircle Logo Container */
+  .login-brand { text-align: center; margin-bottom: 24px !important; }
+  .login-logo-squircle {
+    width: 118px; height: 118px;
+    margin: 0 auto 18px;
+    border-radius: 32px;
+    display: flex; align-items: center; justify-content: center;
+    background: linear-gradient(145deg, #F8FBFF 0%, #E3ECF8 100%);
+    border: 1.5px solid rgba(255,255,255,0.95);
+    box-shadow: 12px 14px 28px rgba(28, 69, 135, 0.16), -10px -10px 24px #FFFFFF, inset 0 2px 2px rgba(255,255,255,0.95);
+    transition: transform 0.25s cubic-bezier(0.22,1,0.36,1);
+  }
+  .login-logo-squircle:hover { transform: translateY(-3px) scale(1.02); }
+  .login-logo-inner { width: 70px; height: 82px; display: flex; align-items: center; justify-content: center; }
+  .login-logo-inner img { max-width: 100%; max-height: 100%; object-fit: contain; filter: drop-shadow(0 6px 10px rgba(15,48,108,0.18)); }
+  [data-theme="dark"] .login-logo-squircle {
+    background: linear-gradient(145deg, #1E335A 0%, #101F3B 100%);
+    border-color: rgba(96,165,250,0.28);
+    box-shadow: 12px 14px 28px rgba(0,0,0,0.52), -8px -8px 20px rgba(59,130,246,0.12), inset 0 1px 0 rgba(147,197,253,0.22);
+  }
+  .login-brand h1 {
+    font-size: 27px !important;
+    font-weight: 900 !important;
+    letter-spacing: 0.8px !important;
+    color: #0B1930 !important;
+    margin: 0 !important;
+  }
+  [data-theme="dark"] .login-brand h1 { color: #F8FAFC !important; }
+  .login-brand p {
+    font-size: 13px !important;
+    color: #5A6B85 !important;
+    margin-top: 5px !important;
+    letter-spacing: 0.15px;
+    font-weight: 500;
+  }
+  [data-theme="dark"] .login-brand p { color: #94A8C7 !important; }
+
+  /* Recessed Neomorphic Pill Inputs */
+  .neo-field { margin-bottom: 14px; }
+  .neo-input-wrap {
+    position: relative;
+    display: flex; align-items: center;
+    border-radius: 999px;
+    background: #E7EFFA;
+    border: 1px solid rgba(255,255,255,0.8);
+    box-shadow: inset 5px 5px 11px #CBD7E9, inset -5px -5px 11px #FFFFFF;
+    transition: box-shadow 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+  }
+  .neo-input-wrap:focus-within {
+    background: #EDF4FD;
+    border-color: rgba(37, 150, 255, 0.55);
+    box-shadow: inset 4px 4px 9px #C3D2E8, inset -4px -4px 9px #FFFFFF, 0 0 0 3px rgba(37, 150, 255, 0.16);
+  }
+  [data-theme="dark"] .neo-input-wrap {
+    background: #0B1830;
+    border-color: rgba(96,165,250,0.16);
+    box-shadow: inset 5px 5px 11px #050B16, inset -3px -3px 9px rgba(59,130,246,0.1);
+  }
+  [data-theme="dark"] .neo-input-wrap:focus-within {
+    border-color: rgba(96,165,250,0.55);
+    box-shadow: inset 4px 4px 9px #040912, 0 0 0 3px rgba(59,130,246,0.2);
+  }
+  .neo-input-icon {
+    position: absolute; left: 19px;
+    color: #5C6E88; display: flex; align-items: center; justify-content: center;
+    pointer-events: none;
+  }
+  [data-theme="dark"] .neo-input-icon { color: #7C95BA; }
+  .neo-input {
+    width: 100%;
+    height: 52px;
+    padding: 0 20px 0 49px;
+    border: none; outline: none; background: transparent;
+    font-size: 14px; font-weight: 500; color: #0F2342;
+    border-radius: 999px;
+  }
+  .neo-input-pw { padding-right: 49px; }
+  .neo-input::placeholder { color: #7889A3; font-weight: 400; }
+  [data-theme="dark"] .neo-input { color: #F1F5F9; }
+  [data-theme="dark"] .neo-input::placeholder { color: #647B9E; }
+  .neo-eye-btn {
+    position: absolute; right: 12px;
+    width: 34px; height: 34px;
+    border: none; border-radius: 50%; background: transparent;
+    color: #5C6E88; display: flex; align-items: center; justify-content: center;
+    cursor: pointer; transition: color 0.15s ease, background 0.15s ease;
+  }
+  .neo-eye-btn:hover { color: #1D6DF2; background: rgba(37,150,255,0.1); }
+  [data-theme="dark"] .neo-eye-btn { color: #8BA4C9; }
+  [data-theme="dark"] .neo-eye-btn:hover { color: #60A5FA; background: rgba(96,165,250,0.14); }
+
+  /* Remember Username Row */
+  .login-options-row {
+    display: flex; align-items: center; justify-content: space-between;
+    margin: 6px 6px 18px;
+  }
+  .neo-remember {
+    display: inline-flex; align-items: center; gap: 10px;
+    font-size: 13px; font-weight: 600; color: #263956;
+    cursor: pointer; user-select: none;
+  }
+  [data-theme="dark"] .neo-remember { color: #CBD5E1; }
+  .neo-remember input { position: absolute; opacity: 0; width: 0; height: 0; }
+  .neo-check-box {
+    width: 22px; height: 22px; border-radius: 7px;
+    display: inline-flex; align-items: center; justify-content: center;
+    background: #E7EFFA;
+    border: 1px solid rgba(255,255,255,0.85);
+    box-shadow: inset 2px 2px 5px #C5D2E6, inset -2px -2px 5px #FFFFFF;
+    transition: all 0.18s ease;
+  }
+  .neo-check-box svg { opacity: 0; transform: scale(0.7); transition: all 0.18s ease; }
+  .neo-remember input:checked + .neo-check-box {
+    background: linear-gradient(135deg, #2596FF 0%, #1D6DF2 100%);
+    border-color: transparent;
+    box-shadow: 0 5px 12px rgba(29, 109, 242, 0.36), inset 0 1px 0 rgba(255,255,255,0.45);
+  }
+  .neo-remember input:checked + .neo-check-box svg { opacity: 1; transform: scale(1); }
+  [data-theme="dark"] .neo-check-box {
+    background: #0B1830; border-color: rgba(96,165,250,0.22);
+    box-shadow: inset 2px 2px 5px #050B16;
+  }
+
+  /* Raised 3D Gradient Blue Pill Button with Arrow Badge */
+  .neo-login-btn {
+    position: relative;
+    width: 100%; height: 54px;
+    border: 1px solid rgba(255,255,255,0.38);
+    border-radius: 999px;
+    background: linear-gradient(95deg, #2596FF 0%, #1D6DF2 54%, #3B49E6 100%);
+    color: #FFFFFF;
+    font-size: 15px; font-weight: 800; letter-spacing: 0.25px;
+    cursor: pointer;
+    display: flex; align-items: center; justify-content: center;
+    padding: 0 56px 0 24px;
+    box-shadow: 0 14px 28px rgba(29, 109, 242, 0.38), 0 4px 10px rgba(59, 73, 230, 0.22), inset 0 2px 2px rgba(255,255,255,0.45);
+    transition: transform 0.18s ease, box-shadow 0.2s ease, filter 0.18s ease;
+  }
+  .neo-login-btn:hover:not(:disabled) {
+    transform: translateY(-2px);
+    box-shadow: 0 18px 34px rgba(29, 109, 242, 0.44), 0 6px 14px rgba(59, 73, 230, 0.26), inset 0 2px 2px rgba(255,255,255,0.52);
+    filter: brightness(1.03);
+  }
+  .neo-login-btn:active:not(:disabled) { transform: translateY(0) scale(0.99); }
+  .neo-login-btn:disabled { opacity: 0.78; cursor: wait; }
+  .btn-login-arrow {
+    position: absolute; right: 10px;
+    width: 34px; height: 34px; border-radius: 50%;
+    background: rgba(255,255,255,0.22);
+    border: 1px solid rgba(255,255,255,0.32);
+    display: flex; align-items: center; justify-content: center;
+    box-shadow: inset 0 1px 0 rgba(255,255,255,0.35);
+    transition: transform 0.2s ease, background 0.2s ease;
+  }
+  .neo-login-btn:hover:not(:disabled) .btn-login-arrow { transform: translateX(3px); background: rgba(255,255,255,0.3); }
+
+  /* Error alert inside neomorphic card */
+  #loginScreen .login-error {
+    border-radius: 14px; font-size: 12.5px; margin-bottom: 14px;
+    padding: 10px 14px; border: 1px solid #FECACA;
+    box-shadow: inset 0 1px 0 rgba(255,255,255,0.6);
+  }
+
+  /* Bottom Spreadsheet Connection Box */
+  .neo-api-box {
+    margin-top: 20px; padding-top: 16px;
+    border-top: 1px solid rgba(148, 163, 184, 0.28);
+    font-size: 12px; text-align: center;
+  }
+  .neo-api-status { margin-bottom: 8px; font-weight: 700; font-size: 12px; }
+  .neo-api-toggle {
+    font-size: 11.5px; font-weight: 700; padding: 7px 16px;
+    border-radius: 999px; cursor: pointer;
+    background: linear-gradient(145deg, #F5F9FF, #E1EBF8);
+    color: #1D4ED8;
+    border: 1px solid rgba(255,255,255,0.9);
+    box-shadow: 5px 5px 12px #C8D6EA, -5px -5px 12px #FFFFFF;
+    transition: transform 0.16s ease, box-shadow 0.16s ease;
+  }
+  .neo-api-toggle:hover { transform: translateY(-1px); color: #1E40AF; }
+  .neo-api-toggle:active { transform: translateY(0); box-shadow: inset 3px 3px 7px #C8D6EA, inset -3px -3px 7px #FFFFFF; }
+  [data-theme="dark"] .neo-api-toggle {
+    background: linear-gradient(145deg, #192C4F, #101E36);
+    color: #60A5FA; border-color: rgba(96,165,250,0.22);
+    box-shadow: 5px 5px 12px #050C18, -3px -3px 9px rgba(59,130,246,0.1);
+  }
+  .neo-api-panel {
+    margin-top: 12px; text-align: left;
+    background: #E8F0FA; padding: 12px; border-radius: 16px;
+    border: 1px solid rgba(255,255,255,0.85);
+    box-shadow: inset 3px 3px 8px #C8D6EA, inset -3px -3px 8px #FFFFFF;
+  }
+  [data-theme="dark"] .neo-api-panel {
+    background: #0C1830; border-color: rgba(96,165,250,0.2);
+    box-shadow: inset 3px 3px 8px #050B16;
+  }
+  .neo-api-label { display: block; font-weight: 700; margin-bottom: 5px; color: #0E4B8A; font-size: 11.5px; }
+  [data-theme="dark"] .neo-api-label { color: #93C5FD; }
+  .neo-api-url { font-size: 11.5px !important; padding: 7px 10px !important; margin-bottom: 8px; border-radius: 10px !important; }
+  .neo-login-hint {
+    margin-top: 14px !important; font-size: 11px !important;
+    color: #5A6B85 !important; text-align: center; line-height: 1.55;
+    background: rgba(255,255,255,0.42); padding: 8px 12px; border-radius: 14px;
+    border: 1px solid rgba(255,255,255,0.65);
+  }
+  [data-theme="dark"] .neo-login-hint {
+    background: rgba(15,29,56,0.55); border-color: rgba(96,165,250,0.16); color: #94A8C7 !important;
+  }
+
+  @media (max-width: 480px) {
+    .login-card { padding: 30px 22px 24px !important; border-radius: 28px !important; }
+    .login-logo-squircle { width: 104px; height: 104px; border-radius: 28px; }
+    .login-logo-inner { width: 62px; height: 74px; }
+    .login-theme-btn { top: 14px; right: 14px; width: 42px; height: 42px; border-radius: 13px; }
+  }
+
 </style>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js" defer></script>
 <style id="dynamicPrintPageStyle">@page { size: A4 portrait; margin: 10mm; }</style>
@@ -991,41 +1133,87 @@
 
 <!-- ==================== LOGIN SCREEN ==================== -->
 <div id="loginScreen">
+  <div class="login-orb o1" aria-hidden="true"></div>
+  <div class="login-orb o2" aria-hidden="true"></div>
+  <div class="login-orb o3" aria-hidden="true"></div>
+  <div class="login-orb o4" aria-hidden="true"></div>
+
+  <button type="button" id="loginThemeBtn" class="login-theme-btn" onclick="toggleLoginTheme()" title="Ganti Tema Terang / Gelap" aria-label="Ganti Tema Terang / Gelap">
+    <svg id="loginThemeIconMoon" viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z"/></svg>
+    <svg id="loginThemeIconSun" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:none;" aria-hidden="true"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+  </button>
+
   <div class="login-card">
     <div class="login-brand">
-      <div id="loginLogoBox" style="width:74px;height:88px;margin:0 auto;"></div>
+      <div class="login-logo-squircle">
+        <div id="loginLogoBox" class="login-logo-inner"></div>
+      </div>
       <h1>PERJADINKU</h1>
       <p>Sistem Informasi Administrasi Perjalanan Dinas</p>
-      <span class="login-badge">Multi Tahun Anggaran</span>
     </div>
+
     <div id="loginError" class="login-error"></div>
+
     <form id="loginForm" onsubmit="handleLogin(event)">
-      <div class="form-group">
-        <label for="loginUsername">Username</label>
-        <input type="text" id="loginUsername" class="form-control" placeholder="Masukkan username" required autocomplete="username">
+      <div class="neo-field">
+        <label class="sr-only" for="loginUsername">Username</label>
+        <div class="neo-input-wrap">
+          <span class="neo-input-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-3.8 3.6-6.5 8-6.5s8 2.7 8 6.5"/></svg>
+          </span>
+          <input type="text" id="loginUsername" class="neo-input" placeholder="Username" required autocomplete="username">
+        </div>
       </div>
-      <div class="form-group">
-        <label for="loginPassword">Password</label>
-        <input type="password" id="loginPassword" class="form-control" placeholder="Masukkan password" required autocomplete="current-password">
+
+      <div class="neo-field">
+        <label class="sr-only" for="loginPassword">Password</label>
+        <div class="neo-input-wrap">
+          <span class="neo-input-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10" width="16" height="11" rx="3"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/><circle cx="12" cy="15.5" r="1.2" fill="currentColor" stroke="none"/></svg>
+          </span>
+          <input type="password" id="loginPassword" class="neo-input neo-input-pw" placeholder="Password" required autocomplete="current-password">
+          <button type="button" id="togglePwBtn" class="neo-eye-btn" onclick="toggleLoginPassword()" title="Lihat / sembunyikan password" aria-label="Lihat atau sembunyikan password">
+            <svg id="eyeIconOff" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M17.94 17.94A10.9 10.9 0 0 1 12 20c-7 0-11-8-11-8a21.8 21.8 0 0 1 5.06-5.94"/><path d="M9.9 4.24A9.1 9.1 0 0 1 12 4c7 0 11 8 11 8a21.8 21.8 0 0 1-2.16 3.19"/><line x1="1" y1="1" x2="23" y2="23"/><path d="M14.12 14.12a3 3 0 1 1-4.24-4.24"/></svg>
+            <svg id="eyeIconOn" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" style="display:none;"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+          </button>
+        </div>
       </div>
-      <button type="submit" id="btnLogin" class="btn btn-primary btn-block">Masuk ke PERJADINKU</button>
+
+      <div class="login-options-row">
+        <label class="neo-remember" for="rememberUserChk">
+          <input type="checkbox" id="rememberUserChk">
+          <span class="neo-check-box" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+          </span>
+          <span>Ingat username saya</span>
+        </label>
+      </div>
+
+      <button type="submit" id="btnLogin" class="neo-login-btn">
+        <span class="btn-login-label">Masuk ke PERJADINKU</span>
+        <span class="btn-login-arrow" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </span>
+      </button>
     </form>
-    <div id="apiConnBox" style="margin-top:14px;padding-top:12px;border-top:1px solid var(--border);font-size:12px;text-align:center;">
-      <div id="apiStatusLine" style="margin-bottom:6px;font-weight:600;"></div>
+
+    <div id="apiConnBox" class="neo-api-box">
+      <div id="apiStatusLine" class="neo-api-status"></div>
       <div id="apiConfigToggleWrap">
-        <button type="button" class="btn btn-secondary btn-sm" style="font-size:11.5px;padding:4px 12px;" onclick="toggleApiConfigPanel()">⚙ Hubungkan Google Spreadsheet</button>
+        <button type="button" class="neo-api-toggle" onclick="toggleApiConfigPanel()">⚙ Hubungkan Google Spreadsheet</button>
       </div>
-      <div id="apiConfigPanel" style="display:none;margin-top:10px;text-align:left;background:#F4F7FA;padding:10px;border-radius:12px;border:1px solid #CBD5E1;">
-        <label style="display:block;font-weight:700;margin-bottom:4px;color:#0E4B8A;font-size:11.5px;">URL Web App Google Apps Script (/exec)</label>
-        <input type="url" id="apiUrlInput" class="form-control" placeholder="https://script.google.com/macros/s/.../exec" style="font-size:11.5px;padding:6px 8px;margin-bottom:8px;">
-        <div style="display:flex;gap:6px;">
-          <button type="button" class="btn btn-primary btn-sm" style="flex:1;font-size:11.5px;" onclick="testAndSaveApiUrl()">Tes &amp; Simpan</button>
-          <button type="button" class="btn btn-secondary btn-sm" style="font-size:11.5px;" onclick="clearApiUrl()">Putus</button>
+      <div id="apiConfigPanel" class="neo-api-panel" style="display:none;">
+        <label for="apiUrlInput" class="neo-api-label">URL Web App Google Apps Script (/exec)</label>
+        <input type="url" id="apiUrlInput" class="form-control neo-api-url" placeholder="https://script.google.com/macros/s/.../exec">
+        <div style="display:flex;gap:8px;">
+          <button type="button" class="btn btn-primary btn-sm" style="flex:1;font-size:11.5px;border-radius:10px;" onclick="testAndSaveApiUrl()">Tes &amp; Simpan</button>
+          <button type="button" class="btn btn-secondary btn-sm" style="font-size:11.5px;border-radius:10px;" onclick="clearApiUrl()">Putus</button>
         </div>
         <div id="apiTestMsg" style="margin-top:6px;font-size:11px;color:#475569;"></div>
       </div>
     </div>
-    <div class="login-hint">
+
+    <div class="login-hint neo-login-hint">
       <b>Admin:</b> admin / dkpg2027<br>
       <b>Operator 1:</b> operator1 / op12027 &nbsp;|&nbsp; <b>Operator 2:</b> operator2 / op22027
     </div>
@@ -1192,6 +1380,12 @@ function applyThemeMode(mode) {
   document.documentElement.setAttribute('data-theme', effective);
   const sel = document.getElementById('themeSelect');
   if (sel) sel.value = mode;
+  const moon = document.getElementById('loginThemeIconMoon');
+  const sun = document.getElementById('loginThemeIconSun');
+  if (moon && sun) {
+    moon.style.display = (effective === 'dark') ? 'none' : 'block';
+    sun.style.display = (effective === 'dark') ? 'block' : 'none';
+  }
 }
 function setThemePreference(mode) {
   localStorage.setItem(getThemeStorageKey(), mode);
@@ -1442,7 +1636,13 @@ function exportExcelCSV(filename, headers, rows) {
  * AUTH, SIDEBAR & NAVIGATION
  * ===================================================================== */
 function initApp() {
-  document.getElementById('loginLogoBox').innerHTML = getLogoImg('width:74px;height:88px;margin:0 auto;');
+  document.getElementById('loginLogoBox').innerHTML = getLogoImg('width:70px;height:82px;margin:0 auto;object-fit:contain;');
+  try {
+    const savedU = localStorage.getItem('PERJADINKU_REMEMBER_USER');
+    const uInp = document.getElementById('loginUsername');
+    const chk = document.getElementById('rememberUserChk');
+    if (savedU && uInp) { uInp.value = savedU; if (chk) chk.checked = true; }
+  } catch (e) {}
   document.getElementById('sidebarLogoBox').innerHTML = getLogoImg('width:32px;height:38px;');
   document.getElementById('todayBadge').textContent = new Date().toLocaleDateString('id-ID', { weekday:'short', day:'numeric', month:'short', year:'numeric' });
   loadUserTheme();
@@ -1450,19 +1650,42 @@ function initApp() {
   if (APP.token) { showShell(); loadData(); }
 }
 
+
+function toggleLoginTheme() {
+  const cur = document.documentElement.getAttribute('data-theme') || 'light';
+  setThemePreference(cur === 'dark' ? 'light' : 'dark');
+}
+function toggleLoginPassword() {
+  const inp = document.getElementById('loginPassword');
+  const off = document.getElementById('eyeIconOff');
+  const on = document.getElementById('eyeIconOn');
+  if (!inp) return;
+  const show = inp.type === 'password';
+  inp.type = show ? 'text' : 'password';
+  if (off && on) {
+    off.style.display = show ? 'none' : 'block';
+    on.style.display = show ? 'block' : 'none';
+  }
+}
 async function handleLogin(e) {
   e.preventDefault();
   const u=document.getElementById('loginUsername').value.trim(), p=document.getElementById('loginPassword').value;
   const errEl=document.getElementById('loginError'), btn=document.getElementById('btnLogin');
-  errEl.style.display='none'; btn.disabled=true; btn.textContent='Memeriksa...';
+  const btnLbl = btn.querySelector('.btn-login-label');
+  errEl.style.display='none'; btn.disabled=true; if (btnLbl) btnLbl.textContent='Memeriksa...'; else btn.textContent='Memeriksa...';
   try {
     const res = await callApi('loginUser', u, p);
     if (!res.success) { errEl.textContent=res.message||'Login gagal.'; errEl.style.display='block'; return; }
+    try {
+      const rem = document.getElementById('rememberUserChk');
+      if (rem && rem.checked && u) localStorage.setItem('PERJADINKU_REMEMBER_USER', u);
+      else localStorage.removeItem('PERJADINKU_REMEMBER_USER');
+    } catch (e) {}
     APP.token=res.token; APP.user=res.user; sessionStorage.setItem('PERDIN_TOKEN', res.token);
     loadUserTheme(); showShell(); await loadData();
     toast('Selamat datang di PERJADINKU, ' + res.user.nama_lengkap);
   } catch (err) { errEl.textContent=err.message; errEl.style.display='block'; }
-  finally { btn.disabled=false; btn.textContent='Masuk ke PERJADINKU'; }
+  finally { btn.disabled=false; if (btnLbl) btnLbl.textContent='Masuk ke PERJADINKU'; else btn.textContent='Masuk ke PERJADINKU'; }
 }
 function showShell() { document.getElementById('loginScreen').style.display='none'; document.getElementById('appShell').style.display='block'; }
 async function handleLogout() { try{await callApi('logoutUser', APP.token);}catch{} forceLogout(); }
@@ -1638,7 +1861,6 @@ function viewDashboard() {
   const pctLap = APP.sppd.length ? Math.min(100, Math.round(APP.laporanPerjalanan.length / APP.sppd.length * 100)) : 0;
   const pctVisum = APP.sppd.length ? Math.min(100, Math.round(APP.visum.length / APP.sppd.length * 100)) : 0;
 
-  // Statistik bulanan (Jan - Des) dari SPPD aktual
   const monthCounts = Array(12).fill(0);
   APP.sppd.forEach(s => { const m = getMonthOf(s.tanggal_berangkat || s.tanggal_sppd); if (m>=1 && m<=12) monthCounts[m-1]++; });
   const maxM = Math.max(1, ...monthCounts);
@@ -1651,34 +1873,59 @@ function viewDashboard() {
 
   const iconSvg = p => `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">${p}</svg>`;
   const uName = (APP.user && (APP.user.nama_lengkap || APP.user.username)) || 'Pengguna';
+  const uRole = adm ? 'Administrator' : 'Operator';
+  const uInit = String(uName).trim().split(/\s+/).map(x=>x[0]).slice(0,2).join('').toUpperCase() || 'U';
+
+  const heroRow = `<div class="dash-hero-row">
+    <div class="hero-grad-card">
+      <div>
+        <h2>Selamat datang, ${esc(uName)}!</h2>
+        <p>${adm ? 'Pantau seluruh surat tugas, SPPD, laporan, dan realisasi perjalanan dinas instansi dalam satu layar.' : 'Kelola surat tugas, SPPD, laporan, dan kuitansi perjalanan dinas Anda dengan cepat dan rapi.'}</p>
+      </div>
+      <div class="hero-status-pill">● ${thn} · ${totalLap}/${Math.max(1, APP.sppd.length)} Laporan Selesai</div>
+    </div>
+    <div class="hero-navy-card">
+      <div class="hero-navy-top">
+        <div class="hero-navy-lbl">${adm ? 'Total SPPD' : 'SPPD Saya'}</div>
+        <div class="hero-navy-val">${APP.sppd.length}</div>
+      </div>
+      <svg viewBox="0 0 180 42" style="width:100%;height:42px;margin-top:8px;">
+        <defs><linearGradient id="spkGrad" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#34D399"/><stop offset="100%" stop-color="#38BDF8"/></linearGradient></defs>
+        <path d="M4,32 C30,10 52,36 82,18 C110,4 138,26 176,12" fill="none" stroke="url(#spkGrad)" stroke-width="3.2" stroke-linecap="round"/>
+      </svg>
+      <div class="hero-navy-sub">↑ ${pctSppd}% terbit dari SPT</div>
+    </div>
+  </div>`;
 
   const steps = [
     { lbl: 'SPT', full: 'Surat Perintah Tugas', cnt: APP.spt.length, meta: adm ? 'Seluruh Operator' : 'Tugas dibuat', view: 'spt' },
-    { lbl: 'SPPD', full: 'Perjalanan Dinas (SPPD)', cnt: APP.sppd.length, meta: `${pctSppd}% dari SPT`, view: 'sppd' },
+    { lbl: 'SPPD', full: 'Perjalanan Dinas (SPPD)', cnt: APP.sppd.length, meta: `${pctSppd}% dari SPT`, view: 'sppd', featured: true },
     { lbl: 'Visum', full: 'Visum SPPD', cnt: APP.visum.length, meta: `${pctVisum}% dari SPPD`, view: 'visum' },
     { lbl: 'Laporan', full: 'Laporan Perjalanan & LDL', cnt: totalLap, meta: `${pctLap}% selesai`, view: 'laporan_perjalanan' },
     { lbl: 'Kuitansi', full: 'Kuitansi & Pembayaran', cnt: APP.kwitansi.length, meta: `${pctLunas}% lunas`, view: 'kwitansi' }
   ];
 
-  const heroHtml = `<div class="dash-hero">
-    <div class="dash-hero-greet">
-      <h2>Selamat datang, ${esc(uName)}!</h2>
-      <p>${adm ? 'Ringkasan seluruh administrasi perjalanan dinas instansi' : 'Pantau progres dokumen perjalanan dinas Anda'} · ${thn}</p>
+  const profileRail = `<div class="dash-rail-card">
+    <div class="rail-profile-head">
+      <div class="rail-avatar">${esc(uInit)}</div>
+      <div style="min-width:0;flex:1;">
+        <div style="font-size:14px;font-weight:800;color:var(--ref-text);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">${esc(uName)}</div>
+        <div style="font-size:12px;color:var(--ref-muted);">${uRole} · PERJADINKU</div>
+      </div>
     </div>
-    <div class="step-strip">
-      ${steps.map(st => `<div class="step-pill ${st.cnt>0?'done':''}" onclick="navigate('${st.view}')" title="Buka menu ${st.lbl}">
-        ${st.cnt>0?'<span class="step-check">✓</span>':''}
-        <div class="step-num">${st.cnt}</div>
-        <div class="step-lbl">${st.lbl}</div>
-      </div>`).join('')}
+    <div class="rail-mini-stats">
+      <div><small>SPT</small><b>${APP.spt.length}</b></div>
+      <div><small>SPPD</small><b>${APP.sppd.length}</b></div>
+      <div><small>Visum</small><b>${APP.visum.length}</b></div>
+      <div><small>Kuitansi</small><b>${APP.kwitansi.length}</b></div>
     </div>
   </div>`;
 
   const stepperCard = `<div class="dash-rail-card">
     <div class="dash-rail-title">Alur &amp; Kelengkapan Dokumen</div>
     <div class="doc-step-list">
-      ${steps.map((st, i) => `<div class="doc-step-row" onclick="navigate('${st.view}')">
-        <div class="doc-step-idx ${st.cnt>0?'ok':''}">${st.cnt>0?'✓':(i+1)}</div>
+      ${steps.map((st, i) => `<div class="doc-step-row ${st.featured?'featured':''}" onclick="navigate('${st.view}')">
+        <div class="doc-step-idx ${!st.featured&&st.cnt>0?'ok':''}">${!st.featured&&st.cnt>0?'✓':(i+1)}</div>
         <div class="doc-step-info">
           <div class="doc-step-name">${st.full}</div>
           <div class="doc-step-meta">${st.meta}</div>
@@ -1698,120 +1945,78 @@ function viewDashboard() {
       <div class="pay-pill lunas">✓ Lunas: ${totalLunas}</div>
       <div class="pay-pill belum">⏳ Belum: ${totalBelum}</div>
     </div>
-    <div class="progress-track"><div class="progress-fill" style="width:${pctLunas}%;background:#16A34A;"></div></div>
-    <div style="display:flex;justify-content:space-between;font-size:11.5px;color:var(--ref-muted);margin-top:6px;">
-      <span>Progres Pelunasan</span><b>${pctLunas}%</b>
-    </div>
+    <div class="progress-track"><div class="progress-fill" style="width:${pctLunas}%;background:#10B981;"></div></div>
   </div>`;
 
-  if (adm) {
-    const opRows = APP.rekapOperator.map(o => `<tr>
-      <td><b>${esc(o.operator_name)}</b></td>
-      <td class="text-center">${o.spt}</td>
-      <td class="text-center">${o.sppd}</td>
-      <td class="text-center">${o.laporan}</td>
-      <td class="text-center">${o.kwitansi}</td>
-      <td class="text-right"><b>${fmtRpFull(o.totalBiaya)}</b></td>
-    </tr>`).join('') || `<tr><td colspan="6" class="empty-state">Belum ada aktivitas Operator.</td></tr>`;
+  const greenCallout = `<div class="green-promo-card">
+    <div>
+      <h4>${adm ? 'Laporan &amp; Rekap' : 'Dokumen Perjalanan'}</h4>
+      <p style="margin-top:6px;">${adm ? 'Pantau frekuensi perjalanan pegawai dan unduh rekap PDF/Excel.' : 'Lengkapi bukti dukung centang manual dan cetak PDF resmi.'}</p>
+    </div>
+    <button class="green-promo-btn" onclick="${adm ? "openLaporanTab('statistik')" : "navigate('laporan_dinas_luar')"}">${adm ? 'Buka Rekap →' : 'Buka Laporan →'}</button>
+  </div>`;
 
-    return heroHtml + `
-      <div class="dash-grid-2col">
-        <div>
-          <div class="dash-mini-grid">
-            <div class="kpi-card">
-              <div class="kpi-top"><div class="kpi-icon">${iconSvg('<path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/>')}</div><span class="kpi-pill">Master</span></div>
-              <div class="kpi-label">Total Pegawai</div>
-              <div class="kpi-value">${APP.pegawai.length}</div>
-              <div class="progress-track"><div class="progress-fill" style="width:100%;"></div></div>
-            </div>
-            <div class="kpi-card">
-              <div class="kpi-top"><div class="kpi-icon cyan">${iconSvg('<path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>')}</div><span class="kpi-pill">${thn}</span></div>
-              <div class="kpi-label">Surat Tugas (SPT)</div>
-              <div class="kpi-value">${APP.spt.length}</div>
-              <div class="progress-track"><div class="progress-fill" style="width:${APP.spt.length?100:5}%;"></div></div>
-            </div>
-            <div class="kpi-card">
-              <div class="kpi-top"><div class="kpi-icon gold">${iconSvg('<rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/>')}</div><span class="kpi-pill">${pctSppd}% SPT</span></div>
-              <div class="kpi-label">Perjalanan Dinas (SPPD)</div>
-              <div class="kpi-value">${APP.sppd.length}</div>
-              <div class="progress-track"><div class="progress-fill" style="width:${pctSppd}%;"></div></div>
-            </div>
-            <div class="kpi-card">
-              <div class="kpi-top"><div class="kpi-icon green">${iconSvg('<circle cx="12" cy="12" r="9"/><path d="M9 12l2 2 4-4"/>')}</div><span class="kpi-pill">${pctLap}% SPPD</span></div>
-              <div class="kpi-label">Laporan &amp; Visum</div>
-              <div class="kpi-value">${totalLap}</div>
-              <div class="progress-track"><div class="progress-fill" style="width:${pctLap}%;background:#16A34A;"></div></div>
-            </div>
-          </div>
+  const opTable = adm ? `<div class="card">
+    <div class="card-header">
+      <div class="card-title">Ringkasan Aktivitas Seluruh Operator</div>
+      <div class="toolbar">${APP.spreadsheetUrl?`<a href="${esc(APP.spreadsheetUrl)}" target="_blank" class="btn btn-secondary btn-sm">Buka Spreadsheet ↗</a>`:''}</div>
+    </div>
+    <div class="table-wrap"><table class="data-table">
+      <thead><tr><th>Nama Operator</th><th class="text-center">SPT</th><th class="text-center">SPPD</th><th class="text-center">Laporan</th><th class="text-center">Kuitansi</th><th class="text-right">Total Realisasi</th></tr></thead>
+      <tbody>${APP.rekapOperator.map(o => `<tr>
+        <td><b>${esc(o.operator_name)}</b></td>
+        <td class="text-center">${o.spt}</td>
+        <td class="text-center">${o.sppd}</td>
+        <td class="text-center">${o.laporan}</td>
+        <td class="text-center">${o.kwitansi}</td>
+        <td class="text-right"><b>${fmtRpFull(o.totalBiaya)}</b></td>
+      </tr>`).join('') || `<tr><td colspan="6" class="empty-state">Belum ada aktivitas Operator.</td></tr>`}</tbody>
+    </table></div>
+  </div>` : '';
 
-          <div class="card">
-            <div class="card-header">
-              <div class="card-title">Statistik Perjalanan Dinas per Bulan (${thn})</div>
-              <button class="btn btn-secondary btn-sm" onclick="openLaporanTab('statistik')">Lihat Statistik Pegawai →</button>
-            </div>
-            <div class="chart-bars">${monthlyChart}</div>
-          </div>
-
-          <div class="card">
-            <div class="card-header">
-              <div class="card-title">Ringkasan Aktivitas Seluruh Operator</div>
-              <div class="toolbar">${APP.spreadsheetUrl?`<a href="${esc(APP.spreadsheetUrl)}" target="_blank" class="btn btn-secondary btn-sm">Buka Spreadsheet ↗</a>`:''}</div>
-            </div>
-            <div class="table-wrap"><table class="data-table">
-              <thead><tr><th>Nama Operator</th><th class="text-center">SPT</th><th class="text-center">SPPD</th><th class="text-center">Laporan</th><th class="text-center">Kuitansi</th><th class="text-right">Total Realisasi</th></tr></thead>
-              <tbody>${opRows}</tbody>
-            </table></div>
-          </div>
+  return `<div class="dash-grid-2col">
+    <div>
+      ${heroRow}
+      <div class="card">
+        <div class="card-header">
+          <div class="card-title">${adm ? 'Statistik Perjalanan Dinas per Bulan' : 'Statistik Perjalanan Dinas Saya per Bulan'} (${thn})</div>
+          ${adm ? `<button class="btn btn-secondary btn-sm" onclick="openLaporanTab('statistik')">Lihat Statistik Pegawai →</button>` : ''}
         </div>
-        <div>
-          ${stepperCard}
-          ${paymentCard}
-        </div>
-      </div>`;
-  }
-
-  // DASHBOARD OPERATOR (HANYA MILIK SENDIRI)
-  const totalPekerjaan = APP.spt.length + APP.sppd.length + APP.kwitansi.length + totalLap;
-  return heroHtml + `
-    <div class="dash-grid-2col">
-      <div>
-        <div class="dash-mini-grid">
+        <div class="chart-bars">${monthlyChart}</div>
+      </div>
+      <div class="dash-bottom-grid" style="grid-template-columns:minmax(0,1.6fr) minmax(200px,1fr);">
+        <div class="dash-mini-grid" style="margin-bottom:0;">
           <div class="kpi-card">
-            <div class="kpi-top"><div class="kpi-icon">${iconSvg('<path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/>')}</div><span class="kpi-pill">${thn}</span></div>
-            <div class="kpi-label">Total Pekerjaan Saya</div>
-            <div class="kpi-value">${totalPekerjaan}</div>
-            <div class="progress-track"><div class="progress-fill" style="width:${totalPekerjaan?100:5}%;"></div></div>
+            <div class="kpi-top"><div class="kpi-icon">${iconSvg('<path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/>')}</div></div>
+            <div class="kpi-label">${adm ? 'Total Pegawai' : 'Pekerjaan Saya'}</div>
+            <div class="kpi-value">${adm ? APP.pegawai.length : (APP.spt.length+APP.sppd.length+APP.kwitansi.length+totalLap)}</div>
           </div>
           <div class="kpi-card">
-            <div class="kpi-top"><div class="kpi-icon cyan">${iconSvg('<path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>')}</div><span class="kpi-pill">Pribadi</span></div>
-            <div class="kpi-label">Perjalanan Dinas Saya</div>
-            <div class="kpi-value">${APP.sppd.length}</div>
-            <div class="progress-track"><div class="progress-fill" style="width:${pctSppd}%;"></div></div>
+            <div class="kpi-top"><div class="kpi-icon cyan">${iconSvg('<path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>')}</div></div>
+            <div class="kpi-label">${adm ? 'Total SPT' : 'SPT Saya'}</div>
+            <div class="kpi-value">${APP.spt.length}</div>
           </div>
           <div class="kpi-card">
-            <div class="kpi-top"><div class="kpi-icon gold">${iconSvg('<circle cx="12" cy="12" r="9"/><path d="M9 12l2 2 4-4"/>')}</div><span class="kpi-pill">${pctLap}%</span></div>
-            <div class="kpi-label">Kelengkapan Laporan</div>
-            <div class="kpi-value">${APP.laporanPerjalanan.length} / ${APP.sppd.length}</div>
-            <div class="progress-track"><div class="progress-fill" style="width:${pctLap}%;background:#16A34A;"></div></div>
+            <div class="kpi-top"><div class="kpi-icon gold">${iconSvg('<circle cx="12" cy="12" r="9"/><path d="M9 12l2 2 4-4"/>')}</div></div>
+            <div class="kpi-label">${adm ? 'Visum &amp; Laporan' : 'Kelengkapan'}</div>
+            <div class="kpi-value">${totalLap}</div>
           </div>
           <div class="kpi-card">
-            <div class="kpi-top"><div class="kpi-icon green">${iconSvg('<rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/>')}</div><span class="kpi-pill">${APP.kwitansi.length} dok</span></div>
-            <div class="kpi-label">Kuitansi Saya</div>
+            <div class="kpi-top"><div class="kpi-icon green">${iconSvg('<rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/>')}</div></div>
+            <div class="kpi-label">${adm ? 'Total Kuitansi' : 'Kuitansi Saya'}</div>
             <div class="kpi-value">${APP.kwitansi.length}</div>
-            <div class="progress-track"><div class="progress-fill" style="width:${pctLunas}%;"></div></div>
           </div>
         </div>
-
-        <div class="card">
-          <div class="card-header"><div class="card-title">Statistik Perjalanan Dinas Saya per Bulan (${thn})</div></div>
-          <div class="chart-bars">${monthlyChart}</div>
-        </div>
+        ${greenCallout}
       </div>
-      <div>
-        ${stepperCard}
-        ${paymentCard}
-      </div>
-    </div>`;
+      ${opTable}
+    </div>
+    <div>
+      ${profileRail}
+      ${stepperCard}
+      ${paymentCard}
+    </div>
+  </div>`;
 }
 
 /* =====================================================================
@@ -2470,7 +2675,7 @@ function kopLaporanDinasLuarHtml(ov=null) {
   const alamat = /^alamat\s*:/i.test(rawAlamat) ? rawAlamat : ('Alamat : ' + rawAlamat);
   const lh = `<div class="kop-drag-logo" style="display:inline-block;position:relative;left:${logoOx}px;">${getLogoImg(`width:${w}px;height:auto;max-height:${Math.round(w*1.32)}px;display:block;margin:0 auto;`)}</div>`;
   const tb = `<div class="kop-drag-kop" style="position:relative;left:${kopOx}px;"><div class="kop-ldl-pemda">${esc(pemda)}</div><div class="kop-ldl-dinas">${esc(dinas)}</div><div class="kop-ldl-alamat">${esc(alamat)}</div></div>`;
-  return `<table class="kop-ldl-table"><tr><td class="kop-ldl-logo-cell" style="width:${w+14}px;">${lh}</td><td class="kop-ldl-text-cell">${tb}</td></tr></table>`;
+  return `<table class="kop-ldl-table"><tr><td class="kop-ldl-logo-cell" style="width:${w+14}px;">${lh}</td><td style="width:4px;background:#8A8F94 !important;padding:0 !important;-webkit-print-color-adjust:exact;print-color-adjust:exact;"></td><td class="kop-ldl-text-cell" style="border-left:none !important;padding:2px 0 2px 14px !important;">${tb}</td></tr></table>`;
 }
 function kopSuratHtml(serif=false, ov=null) {
   const s = ov || APP.settings;
@@ -2552,13 +2757,13 @@ function buildStandalonePrintHtml(innerHtml, title, cfg) {
   .kop-pemda { font-size: 14.5pt; font-weight: 800; letter-spacing: 0.4px; color: #000; }
   .kop-dinas { font-size: 18pt; font-weight: 900; letter-spacing: 0.6px; color: #000; line-height: 1.1; }
   .kop-alamat { font-size: 8.6pt; font-weight: 600; color: #000; margin-top: 2px; }
-  .kop-ldl-table { width: 100%; border-collapse: collapse; margin-bottom: 14px; border: none !important; }
+  .kop-ldl-table { width: 100%; border-collapse: collapse; margin-bottom: 16px; border: none !important; }
   .kop-ldl-table td { border: none !important; vertical-align: middle; padding: 0; }
-  .kop-ldl-logo-cell { width: 68px; text-align: center; padding-right: 10px !important; }
-  .kop-ldl-text-cell { border-left: 1.2px solid #777 !important; padding-left: 12px !important; text-align: left; }
-  .kop-ldl-pemda { font-family: 'Times New Roman', Georgia, serif; font-size: 14.5pt; font-weight: 400; letter-spacing: 0.3px; color: #000; line-height: 1.15; }
-  .kop-ldl-dinas { font-family: Arial, Helvetica, sans-serif; font-size: 14pt; font-weight: 700; text-decoration: underline; text-underline-offset: 2px; color: #000; line-height: 1.2; margin: 1px 0 2px; }
-  .kop-ldl-alamat { font-family: Arial, Helvetica, sans-serif; font-size: 8.8pt; font-weight: 400; color: #000; line-height: 1.25; }
+  .kop-ldl-logo-cell { width: 72px; text-align: center; padding-right: 12px !important; }
+  .kop-ldl-text-cell { border-left: 4px solid #8A8F94 !important; padding: 2px 0 2px 14px !important; text-align: left; }
+  .kop-ldl-pemda { font-family: 'Times New Roman', Georgia, serif; font-size: 16.5pt; font-weight: 400; letter-spacing: 0.2px; color: #000; line-height: 1.12; }
+  .kop-ldl-dinas { font-family: Arial, Helvetica, sans-serif; font-size: 15.5pt; font-weight: 700; display: inline-block; border-bottom: 2px solid #000; padding-bottom: 1px; color: #000; line-height: 1.15; margin: 2px 0 3px; }
+  .kop-ldl-alamat { font-family: Arial, Helvetica, sans-serif; font-size: 9.2pt; font-weight: 400; color: #000; line-height: 1.28; }
   .doc-title { text-align: center; font-size: 12.2pt; font-weight: bold; text-decoration: underline; margin: 12px 0 3px; color: #000; }
   .doc-nomor { text-align: center; font-size: 10.3pt; margin-bottom: 14px; color: #000; }
   .doc-table { width: 100%; border-collapse: collapse; font-size: 9.6pt; }
@@ -2687,7 +2892,7 @@ function printSPPD(id){ const r=APP.sppd.find(x=>x.id===id); if(!r)return; const
 function printVisum(id){ const r=APP.visum.find(x=>x.id===id); if(!r)return; const k=getPegawaiById(r.visum_6_pejabat_id)||getDefaultKepala(); showPrint('Cetak Visum — '+r.nomor_sppd,`<div class="paper-a4"><table class="doc-table" style="font-size:9.6pt;"><tr><td style="width:50%;"></td><td style="width:50%;padding:8px 10px;"><table class="doc-plain" style="width:100%;"><tr><td style="width:20px;">I.</td><td style="width:92px;">Berangkat dari</td><td style="width:8px;">:</td><td><b>${esc(r.visum_1_dari)}</b></td></tr><tr><td></td><td>Ke</td><td>:</td><td><b>${esc(r.visum_1_ke)}</b></td></tr><tr><td></td><td>Pada Tanggal</td><td>:</td><td><b>${fmtDateID(r.visum_1_tgl)}</b></td></tr></table><div style="text-align:center;margin-top:14px;"><div><b>${esc(r.visum_1_jabatan_atas||'Kepala Sub Bagian Program')}</b></div><div><b>${esc(r.visum_1_jabatan_bawah||'Selaku PEJABAT PELAKSANA TEKNIS KEGIATAN')}</b></div><div style="height:56px;"></div><div class="ttd-name">${esc(r.visum_1_pejabat||'')}</div><div><b>${esc(r.visum_1_pangkat||'')}</b></div><div><b>NIP. ${esc(r.visum_1_nip||'')}</b></div></div></td></tr><tr style="height:125px;"><td style="padding:8px 10px;"><table class="doc-plain" style="width:100%;"><tr><td style="width:24px;">II.</td><td style="width:86px;">Tiba di</td><td style="width:8px;">:</td><td><b>${esc(r.visum_2_tiba||'')}</b></td></tr><tr><td></td><td>Pada Tanggal</td><td>:</td><td><b>${r.visum_2_tgl?fmtDateID(r.visum_2_tgl):''}</b></td></tr></table><div style="margin-top:55px;">(....................................................)<br>NIP.</div></td><td style="padding:8px 10px;"><table class="doc-plain" style="width:100%;"><tr><td style="width:24px;">III.</td><td style="width:88px;">Berangkat dari</td><td style="width:8px;">:</td><td><b>${esc(r.visum_3_dari||'')}</b></td></tr><tr><td></td><td>Ke</td><td>:</td><td><b>${esc(r.visum_3_ke||'')}</b></td></tr><tr><td></td><td>Pada Tanggal</td><td>:</td><td><b>${r.visum_3_tgl?fmtDateID(r.visum_3_tgl):''}</b></td></tr></table><div style="margin-top:42px;">(....................................................)<br>NIP.</div></td></tr><tr style="height:120px;"><td style="padding:8px 10px;"><table class="doc-plain" style="width:100%;"><tr><td style="width:24px;">IV.</td><td style="width:86px;">Tiba di</td><td style="width:8px;">:</td><td>${esc(r.visum_4_tiba||'')}</td></tr><tr><td></td><td>Pada tanggal</td><td>:</td><td>${r.visum_4_tgl?fmtDateID(r.visum_4_tgl):''}</td></tr></table><div style="margin-top:55px;">(....................................................)<br>NIP.</div></td><td style="padding:8px 10px;"><table class="doc-plain" style="width:100%;"><tr><td style="width:24px;">V.</td><td style="width:88px;">Berangkat dari</td><td style="width:8px;">:</td><td>${esc(r.visum_5_dari||'')}</td></tr><tr><td></td><td>Ke</td><td>:</td><td>${esc(r.visum_5_ke||'')}</td></tr><tr><td></td><td>Pada tanggal</td><td>:</td><td>${r.visum_5_tgl?fmtDateID(r.visum_5_tgl):''}</td></tr></table><div style="margin-top:42px;">(....................................................)<br>NIP.</div></td></tr><tr><td style="padding:8px 10px;"><table class="doc-plain" style="width:100%;"><tr><td style="width:24px;">VI.</td><td style="width:94px;">Tiba kembali di<br>[Tempat Kedudukan]</td><td style="width:8px;">:</td><td><b>${esc(r.visum_6_tiba||'Manokwari')}</b></td></tr><tr><td></td><td>Pada Tanggal</td><td>:</td><td><b>${r.visum_6_tgl?fmtDateID(r.visum_6_tgl):''}</b></td></tr></table><div style="text-align:center;margin-top:16px;"><div><b>${esc(k.jabatan||'Plt. KEPALA DINAS')},</b></div><div style="height:58px;"></div><div class="ttd-name">${esc(k.nama||'')}</div><div><b>${esc(k.pangkat_golongan||'')}</b></div><div><b>NIP. ${esc(k.nip||'')}</b></div></div></td><td style="padding:14px 12px;text-align:center;vertical-align:top;">Telah diperiksa dengan keterangan bahwa, perjalanan tersebut diatas benar-benar dilakukan atas perintahnya dan semata-mata untuk kepentingan jabatan dalam waktu yang sesingkat singkatnya</td></tr><tr><td colspan="2" style="padding:7px 10px;"><b>VII. Catatan lain - lain :</b> ${esc(r.catatan_lain||'')}</td></tr><tr><td colspan="2" style="padding:8px 10px;"><b>VIII. PERHATIAN</b><br>Pengguna Anggaran / Kuasa Pengguna Anggaran yang menerbitkan SPD, pejabat / pegawai / pihak lain yang melakukan perjalanan dinas, para pejabat yang mengesahkan tanggal berangkat / tiba, serta bendahara pengeluaran bertanggung jawab berdasarkan peraturan-peraturan Keuangan Daerah apabila negara menderita rugi akibat kesalahan, kelalaian dan kealpaannya.</td></tr></table></div>`); }
 function printLaporanPerjalanan(id){ const r=APP.laporanPerjalanan.find(x=>x.id===id); if(!r)return; const keu=getPegawaiById(r.keuangan_id)||APP.pegawai.find(p=>p.is_keuangan==='YA')||{}; showPrint('Cetak Laporan Perjalanan Dinas',`<div class="paper-a4"><div style="text-align:center;font-weight:bold;font-size:12.5pt;margin-bottom:16px;">LAPORAN PERJALANAN DINAS</div><p style="margin-bottom:14px;">Yth. Kepala Dinas Ketahanan Pangan<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Provinsi Papua Barat<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;selaku Pengguna Anggaran<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;melalui Bendahara Pengeluaran SKPD<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;di Manokwari</p><p style="margin-bottom:8px;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Dengan ini saya melaporkan bahwa saya:</p><table class="doc-table" style="margin-bottom:10px;font-size:10pt;"><tr><td style="width:32%;">Nama</td><td style="width:3%;">:</td><td><b>${esc(r.pegawai_nama)}</b></td></tr><tr><td>NIP</td><td>:</td><td>${esc(r.pegawai_nip)}</td></tr><tr><td>Pangkat/Golongan</td><td>:</td><td>${esc(r.pegawai_pangkat)}</td></tr><tr><td>Jabatan</td><td>:</td><td>${esc(r.pegawai_jabatan)}</td></tr></table><p style="margin-bottom:8px;text-align:justify;">Benar-benar telah melaksanakan perjalanan dinas sesuai dengan Surat Perintah Perjalanan Dinas:</p><table class="lpd-outer-table" style="margin-bottom:12px;"><tr><td style="width:32%;border-right:1px solid #000;">Nomor SPPD</td><td style="width:3%;">:</td><td colspan="2">${esc(r.nomor_sppd)}</td></tr><tr><td style="border-right:1px solid #000;">Tanggal SPPD</td><td>:</td><td colspan="2">${fmtDateID(r.tanggal_sppd)}</td></tr><tr><td style="border-right:1px solid #000;">Maksud Perjalanan Dinas</td><td>:</td><td colspan="2">${esc(r.maksud_perjalanan)}</td></tr><tr><td style="border-right:1px solid #000;">Tempat Tujuan</td><td>:</td><td colspan="2">${esc(r.tempat_tujuan)}</td></tr><tr><td style="border-right:1px solid #000;">Harga Tiket Pergi</td><td>:</td><td style="width:43%;">Rp. &nbsp;&nbsp; ${fmtRp(r.tiket_pergi)}</td><td style="text-align:right;padding-right:16px;">(Terlampir)</td></tr><tr><td style="border-right:1px solid #000;">Harga Tiket Pulang</td><td>:</td><td>Rp. &nbsp;&nbsp; ${fmtRp(r.tiket_pulang)}</td><td style="text-align:right;padding-right:16px;">(Terlampir)</td></tr><tr><td style="border-right:1px solid #000;">Transportasi Lokal</td><td>:</td><td>Rp. &nbsp;&nbsp; ${fmtRp(r.transport_lokal)}</td><td style="text-align:right;padding-right:16px;">(Terlampir)</td></tr><tr><td style="border-right:1px solid #000;">Transportasi Darat</td><td>:</td><td>Rp. &nbsp;&nbsp; ${fmtRp(r.transport_darat)}</td><td style="text-align:right;padding-right:16px;">(Terlampir)</td></tr><tr><td style="border-right:1px solid #000;">Hotel/Penginapan</td><td>:</td><td>Rp. &nbsp;&nbsp; ${fmtRp(r.hotel)}</td><td style="text-align:right;padding-right:16px;">(Terlampir)</td></tr><tr><td style="border-right:1px solid #000;">Jumlah</td><td>:</td><td colspan="2">Rp. &nbsp;&nbsp; ${fmtRp(r.jumlah_total)}</td></tr><tr><td style="border-right:1px solid #000;padding-bottom:8px;">Keterangan lain-lain</td><td></td><td colspan="2">${esc(r.keterangan_lain||'')}</td></tr></table><p style="text-align:justify;margin-bottom:10px;">Berikut ini saya lampirkan bukti-bukti tiket, boarding pass, transportasi lokal, transportasi darat dan bukti/bill hotel sebagai pertanggungjawaban perjalanan dinas dimaksud.</p><p style="text-align:justify;margin-bottom:10px;">Segala kerugian daerah akibat kesalahan, kelalaian dan kealpaan saya atas bukti-bukti tersebut sepenuhnya menjadi tanggung jawab saya dan apabila dikemudian hari terdapat kekeliruan dan atau kelebihan atas penggunaan bukti pengeluaran tersebut, saya bersedia untuk menyetorkan kelebihan belanja tersebut ke Kas Daerah.</p><p style="text-align:center;margin:14px 0 32px;">Demikian laporan saya, atas perhatian Bapak/Ibu, diucapkan terima kasih.</p><table class="doc-table" style="font-size:10pt;"><tr><td style="width:50%;text-align:center;padding:8px 12px 12px;">Diterima tanggal, ${fmtDateID(r.tanggal_diterima)}<br>Keuangan SKPD<div style="height:68px;"></div><div style="text-align:left;padding-left:14px;">Nama : <b>${esc(keu.nama||'')}</b><br>NIP &nbsp;&nbsp;&nbsp;: <b>${esc(keu.nip||'')}</b></div></td><td style="width:50%;text-align:center;padding:8px 12px 12px;">${esc(APP.settings.kota_surat||'Manokwari')}, ${fmtDateID(r.tanggal_laporan)}<br>Pegawai yang melaksanakan<br>perjalanan dinas<div style="height:54px;"></div><div><b>${esc(r.pegawai_nama)}</b><br><b>NIP. ${esc(r.pegawai_nip)}</b></div></td></tr></table><div style="font-size:8pt;margin-top:12px;">*Diisi dengan huruf kapital</div></div>`); }
 function printLaporanDinasLuar(id){ const r=APP.laporanDinasLuar.find(x=>x.id===id); if(!r)return; const p=getPegawaiById(r.pegawai_id)||{}, a=getPegawaiById(r.atasan_id)||{}, hasil=safeJSON(r.hasil_kegiatan_json,[]), ken=safeJSON(r.kendala_json,[]), tl=safeJSON(r.tindak_lanjut_json,[]), bd=safeJSON(r.bukti_dukung_json,{}), c=v=>v?'☑':'☐'; showPrint('Cetak Laporan Dinas Luar',`<div class="paper-a4">${kopLaporanDinasLuarHtml()}<div style="font-weight:bold;font-size:11.5pt;margin:8px 0 6px;">LAPORAN DINAS LUAR</div><table class="doc-table" style="font-size:9.3pt;margin-bottom:10px;"><tr><th style="width:4%;">NO</th><th colspan="2" style="width:46%;">ASN YANG MELAKUKAN DINAS LUAR</th><th style="width:4%;">NO</th><th colspan="2" style="width:46%;">ATASAN LANGSUNG</th></tr><tr><td class="text-center">1</td><td>NAMA</td><td><b>${esc(p.nama||'')}</b></td><td class="text-center">1</td><td>NAMA</td><td><b>${esc(a.nama||'')}</b></td></tr><tr><td class="text-center">2</td><td>NIP</td><td>${esc(p.nip||'')}</td><td class="text-center">2</td><td>NIP</td><td>${esc(a.nip||'')}</td></tr><tr><td class="text-center">3</td><td>PANGKAT/GOL</td><td>${esc(p.pangkat_golongan||'')}</td><td class="text-center">3</td><td>PANGKAT/GOL</td><td>${esc(a.pangkat_golongan||'')}</td></tr><tr><td class="text-center">4</td><td>JABATAN</td><td>${esc(p.jabatan||'')}</td><td class="text-center">4</td><td>JABATAN</td><td>${esc(a.jabatan||'')}</td></tr><tr><td class="text-center">5</td><td>UNIT KERJA</td><td>${esc(p.unit_kerja||'Dinas Ketahanan Pangan')}</td><td class="text-center">5</td><td>UNIT KERJA</td><td>${esc(a.unit_kerja||'Dinas Ketahanan Pangan')}</td></tr></table><div style="font-weight:bold;margin:8px 0 4px;">A. PERJALANAN</div><table class="doc-table" style="font-size:9.3pt;"><tr><td style="width:28%;">DASAR</td><td><b>${esc(r.dasar)}</b></td></tr><tr><td>NOMOR SPT</td><td><b>${esc(r.nomor_spt)}</b></td></tr><tr><td>NOMOR SPPD</td><td><b>${esc(r.nomor_sppd)}</b></td></tr><tr><td>DALAM RANGKA</td><td><b>${esc(r.dalam_rangka)}</b></td></tr><tr><td>TEMPAT TUJUAN</td><td><b>${esc(r.tempat_tujuan)}</b></td></tr><tr><td>LAMANYA</td><td><b>${r.lama_hari} (${lamaKata(r.lama_hari)}) Hari</b></td></tr><tr><td>TANGGAL BERANGKAT</td><td><b>${fmtDateID(r.tanggal_berangkat)}</b></td></tr><tr><td>TANGGAL KEMBALI</td><td><b>${fmtDateID(r.tanggal_kembali)}</b></td></tr></table><div style="font-weight:bold;margin:10px 0 4px;">B. HASIL KEGIATAN</div><table class="doc-table" style="font-size:9.3pt;"><tr><th style="width:6%;">NO</th><th>URAIAN</th></tr>${(hasil.length?hasil:['-']).map((x,i)=>`<tr><td class="text-center">${i+1}</td><td>${esc(x)}</td></tr>`).join('')}</table><div style="font-weight:bold;margin:10px 0 4px;">C. KENDALA</div><table class="doc-table" style="font-size:9.3pt;"><tr><th style="width:6%;">NO</th><th>URAIAN</th></tr>${(ken.length?ken:['Tidak ada kendala']).map((x,i)=>`<tr><td class="text-center">${i+1}</td><td>${esc(x)}</td></tr>`).join('')}</table><div style="font-weight:bold;margin:10px 0 4px;">D. TINDAK LANJUT</div><table class="doc-table" style="font-size:9.3pt;"><tr><th style="width:6%;">NO</th><th>URAIAN</th></tr>${(tl.length?tl:['-']).map((x,i)=>`<tr><td class="text-center">${i+1}</td><td>${esc(x)}</td></tr>`).join('')}</table><div style="font-weight:bold;margin:10px 0 4px;">E. BUKTI DUKUNG</div><div class="bd-print-list">${[['spt','SURAT PERINTAH TUGAS'],['sppd_visum','SPPD YANG TELAH DI VISUM'],['tiket','TIKET'],['boarding_pass','BOARDING PASS'],['bill_hotel','BILL HOTEL'],['foto','FOTO KEGIATAN'],['scan_pdf','DOKUMEN ASLI DI SCAN FORMAT PDF DALAM SATU FILE']].map(([k,lbl],i)=>`<label class="bd-print-item" title="Klik untuk centang / hapus centang manual"><input type="checkbox" class="bd-native-chk" ${bd[k]?'checked':''} onchange="toggleBuktiDukungPreview('${esc(r.id)}','${k}',this)"><span style="width:18px;">${i+1}.</span><span class="bd-box">${bd[k]?'✓':''}</span><span>${lbl}</span></label>`).join('')}</div><table class="doc-plain" style="width:100%;margin-top:26px;"><tr><td style="width:50%;text-align:center;"><br><b>STAF,</b><div class="ttd-space"></div><div class="ttd-name">${esc(p.nama||'')}</div><div><b>NIP. ${esc(p.nip||'')}</b></div></td><td style="width:50%;text-align:center;">${esc(APP.settings.kota_surat||'Manokwari')}, ${fmtDateID(r.tanggal_laporan)}<br><b>${esc(String(a.jabatan||'KEPALA SUB BAGIAN PROGRAM').toUpperCase())},</b><div class="ttd-space"></div><div class="ttd-name">${esc(a.nama||'')}</div><div><b>NIP. ${esc(a.nip||'')}</b></div></td></tr></table></div>`); }
-function printKwitansi(id){ const r=APP.kwitansi.find(x=>x.id===id); if(!r)return; const p=getPegawaiById(r.pegawai_id)||{}, k=getPegawaiById(r.kpa_id)||getDefaultKepala(), b=getPegawaiById(r.bendahara_id)||APP.pegawai.find(x=>x.is_bendahara==='YA')||{}; showPrint('Cetak Kuitansi — '+r.nomor_kwitansi,`<div class="paper-a4">${kopSuratHtml()}<div style="text-align:right;font-weight:bold;margin:8px 0;">Tahun Anggaran : ${r.tahun}</div><table class="doc-plain" style="margin-bottom:14px;"><tr><td style="width:120px;">No. Rekening</td><td style="width:12px;">:</td><td>${esc(r.nomor_rekening)}</td></tr><tr><td>No. Kwitansi</td><td>:</td><td>${esc(r.nomor_kwitansi)}</td></tr></table><div style="text-align:center;font-weight:bold;text-decoration:underline;font-size:12.5pt;letter-spacing:3px;margin:12px 0 18px;">KUITANSI</div><table class="doc-plain" style="width:100%;font-size:10.3pt;"><tr><td style="width:155px;padding-bottom:8px;">Sudah terima dari</td><td style="width:12px;">:</td><td>${esc(r.terima_dari)}</td></tr><tr><td style="padding-bottom:8px;">Sebesar</td><td>:</td><td><b>Rp. &nbsp;&nbsp;&nbsp; ${fmtRp(r.total_bayar)},-</b></td></tr><tr><td style="padding-bottom:8px;">Terbilang</td><td>:</td><td><b><i>${esc(r.terbilang)}</i></b></td></tr><tr><td>Untuk Pengeluaran</td><td>:</td><td>${esc(r.untuk_pengeluaran)}<table class="doc-plain" style="width:100%;margin-top:10px;"><tr><td style="width:20px;">1.</td><td>Uang Harian (${fmtRp(r.uang_harian_rate)} x ${r.uang_harian_hari} hari)</td><td style="width:10px;">:</td><td style="width:120px;"><b>Rp. &nbsp; ${fmtRp(r.uang_harian_total)}</b></td></tr><tr><td>2.</td><td>Biaya Transportasi</td><td>:</td><td><b>Rp. &nbsp; ${fmtRp(r.biaya_transportasi)}</b></td></tr><tr><td>3.</td><td>Biaya Penginapan (${fmtRp(r.penginapan_rate)} x ${r.penginapan_malam} hari)</td><td>:</td><td><b>Rp. &nbsp; ${fmtRp(r.penginapan_total)}</b></td></tr><tr><td>4.</td><td>Uang Representasi Perjalanan Dinas</td><td>:</td><td><b>Rp. &nbsp; ${fmtRp(r.uang_representasi)}</b></td></tr><tr><td>5.</td><td>Biaya Taksi</td><td>:</td><td style="border-bottom:2px solid #000;"><b>Rp. &nbsp; ${fmtRp(r.biaya_taksi)} &nbsp; +</b></td></tr><tr><td></td><td style="text-align:right;padding-right:16px;"><b>Total</b></td><td>:</td><td><b>Rp. &nbsp; ${fmtRp(r.total_bayar)},-</b></td></tr></table></td></tr></table><div style="text-align:right;margin:28px 0 8px;">${esc(APP.settings.kota_surat||'Manokwari')}, ${fmtDateID(r.tanggal_kwitansi)}</div><table class="doc-table" style="text-align:center;font-size:9.3pt;"><tr><td style="width:33.3%;padding:8px 6px;">Mengetahui,<br>${esc(k.jabatan||'Plt. Kepala Dinas')}/<br>Kuasa Pengguna Anggaran<div style="height:56px;"></div><div class="ttd-name">${esc(k.nama||'')}</div><div><b>NIP. ${esc(k.nip||'')}</b></div></td><td style="width:33.3%;padding:8px 6px;"><br>Lunas Dibayar<br>Bendahara Pengeluaran,<div style="height:56px;"></div><div class="ttd-name">${esc(b.nama||'')}</div><div><b>NIP. ${esc(b.nip||'')}</b></div></td><td style="width:33.3%;padding:8px 6px;"><br>Yang Menerima,<div style="height:70px;"></div><div class="ttd-name">${esc(p.nama||'')}</div><div><b>NIP. ${esc(p.nip||'')}</b></div></td></tr></table></div>`); }
+function printKwitansi(id){ const r=APP.kwitansi.find(x=>x.id===id); if(!r)return; const p=getPegawaiById(r.pegawai_id)||{}, k=getPegawaiById(r.kpa_id)||getDefaultKepala(), b=getPegawaiById(r.bendahara_id)||APP.pegawai.find(x=>x.is_bendahara==='YA')||{}; showPrint('Cetak Kuitansi — '+r.nomor_kwitansi,`<div class="paper-a4">${kopSuratHtml()}<div style="text-align:right;font-weight:bold;margin:8px 0;">Tahun Anggaran : ${r.tahun}</div><table class="doc-plain" style="margin-bottom:14px;"><tr><td style="width:120px;">No. Rekening</td><td style="width:12px;">:</td><td>${esc(r.nomor_rekening)}</td></tr><tr><td>No. Kwitansi</td><td>:</td><td>${esc(r.nomor_kwitansi)}</td></tr></table><div style="text-align:center;font-weight:bold;text-decoration:underline;font-size:12.5pt;letter-spacing:3px;margin:12px 0 18px;">KUITANSI</div><table class="doc-plain" style="width:100%;font-size:10.3pt;"><tr><td style="width:155px;padding-bottom:8px;">Sudah terima dari</td><td style="width:12px;">:</td><td>${esc(r.terima_dari)}</td></tr><tr><td style="padding-bottom:8px;">Sebesar</td><td>:</td><td><b>Rp. &nbsp;&nbsp;&nbsp; ${fmtRp(r.total_bayar)},-</b></td></tr><tr><td style="padding-bottom:8px;">Terbilang</td><td>:</td><td><b><i>${esc(r.terbilang)}</i></b></td></tr><tr><td>Untuk Pengeluaran</td><td>:</td><td>${esc(r.untuk_pengeluaran)}<table class="doc-plain" style="width:100%;margin-top:10px;"><tr><td style="width:20px;">1.</td><td>Uang Harian (${fmtRp(r.uang_harian_rate)} x ${r.uang_harian_hari} hari)</td><td style="width:10px;">:</td><td style="width:120px;"><b>Rp. &nbsp; ${fmtRp(r.uang_harian_total)}</b></td></tr><tr><td>2.</td><td>Biaya Transportasi</td><td>:</td><td><b>Rp. &nbsp; ${fmtRp(r.biaya_transportasi)}</b></td></tr><tr><td>3.</td><td>Biaya Penginapan (${fmtRp(r.penginapan_rate)} x ${r.penginapan_malam} hari)</td><td>:</td><td><b>Rp. &nbsp; ${fmtRp(r.penginapan_total)}</b></td></tr><tr><td>4.</td><td>Uang Representasi Perjalanan Dinas</td><td>:</td><td><b>Rp. &nbsp; ${fmtRp(r.uang_representasi)}</b></td></tr><tr><td>5.</td><td>Biaya Taksi</td><td>:</td><td style="border-bottom:2px solid #000;"><b>Rp. &nbsp; ${fmtRp(r.biaya_taksi)} &nbsp; +</b></td></tr><tr><td></td><td style="text-align:right;padding-right:16px;"><b>Total</b></td><td>:</td><td><b>Rp. &nbsp; ${fmtRp(r.total_bayar)},-</b></td></tr></table></td></tr></table><div class="kwt-date-line">${esc(APP.settings.kota_surat||'Manokwari')}, ${fmtDateID(r.tanggal_kwitansi)}</div><table class="kwt-sign-table"><tr><td><div class="kwt-sign-cell"><div class="kwt-sign-top">Mengetahui,<br>${esc(k.jabatan||'Plt. Kepala Dinas')}/<br>Kuasa Pengguna Anggaran</div><div class="kwt-sign-bot"><div class="kwt-sign-name">${esc(k.nama||'')}</div><div class="kwt-sign-nip">NIP. ${esc(k.nip||'')}</div></div></div></td><td><div class="kwt-sign-cell"><div class="kwt-sign-top mid">Lunas Dibayar<br>Bendahara Pengeluaran,</div><div class="kwt-sign-bot"><div class="kwt-sign-name">${esc(b.nama||'')}</div><div class="kwt-sign-nip">NIP. ${esc(b.nip||'')}</div></div></div></td><td><div class="kwt-sign-cell"><div class="kwt-sign-top mid">Yang Menerima,</div><div class="kwt-sign-bot"><div class="kwt-sign-name">${esc(p.nama||'')}</div><div class="kwt-sign-nip">NIP. ${esc(p.nip||'')}</div></div></div></td></tr></table></div>`); }
 
 
 function refreshApiStatusUI() {
