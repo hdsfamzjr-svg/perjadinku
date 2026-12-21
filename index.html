@@ -1123,6 +1123,12 @@
     .login-theme-btn { top: 14px; right: 14px; width: 42px; height: 42px; border-radius: 13px; }
   }
 
+
+  /* Hard separation between Login Screen and App Shell */
+  body.auth-active #loginScreen { display: none !important; }
+  body.auth-active #appShell { display: block !important; }
+  body:not(.auth-active) #appShell { display: none !important; }
+
 </style>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js" defer></script>
 <style id="dynamicPrintPageStyle">@page { size: A4 portrait; margin: 10mm; }</style>
@@ -1687,9 +1693,9 @@ async function handleLogin(e) {
   } catch (err) { errEl.textContent=err.message; errEl.style.display='block'; }
   finally { btn.disabled=false; if (btnLbl) btnLbl.textContent='Masuk ke PERJADINKU'; else btn.textContent='Masuk ke PERJADINKU'; }
 }
-function showShell() { document.getElementById('loginScreen').style.display='none'; document.getElementById('appShell').style.display='block'; }
+function showShell() { document.body.classList.add('auth-active'); const ls=document.getElementById('loginScreen'), ap=document.getElementById('appShell'); if(ls) ls.style.display='none'; if(ap) ap.style.display='block'; window.scrollTo(0,0); }
 async function handleLogout() { try{await callApi('logoutUser', APP.token);}catch{} forceLogout(); }
-function forceLogout() { APP.token=''; APP.user=null; APP.view='dashboard'; sessionStorage.removeItem('PERDIN_TOKEN'); document.getElementById('appShell').style.display='none'; document.getElementById('loginScreen').style.display='flex'; document.getElementById('loginPassword').value=''; loadUserTheme(); }
+function forceLogout() { APP.token=''; APP.user=null; APP.view='dashboard'; sessionStorage.removeItem('PERDIN_TOKEN'); document.body.classList.remove('auth-active'); document.getElementById('appShell').style.display='none'; document.getElementById('loginScreen').style.display='flex'; window.scrollTo(0,0); document.getElementById('loginPassword').value=''; loadUserTheme(); }
 
 function renderSidebarNav() {
   const adm = isAdmin();
