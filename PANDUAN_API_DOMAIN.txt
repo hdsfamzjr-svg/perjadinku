@@ -1,0 +1,40 @@
+================================================================
+PERJADINKU — MODE LIVE DOMAIN SENDIRI + GOOGLE SPREADSHEET API
+================================================================
+
+Dengan versi ini, index.html berjalan LANGSUNG di domain Anda
+(tanpa iframe & tanpa banner Google) tetapi seluruh data tetap
+tersimpan dan tersinkronisasi penuh ke Google Spreadsheet!
+
+LANGKAH 1 — DEPLOY BACKEND GOOGLE APPS SCRIPT (1x SAJA)
+1. Buka https://script.google.com -> klik "New project".
+2. Hapus isi Code.gs lama, lalu tempel seluruh isi file:
+   backend-gas/Code.gs
+3. Pilih fungsi "setupDatabase" di toolbar atas -> klik "Run".
+   (Setujui izin akses Google Drive & Spreadsheet sekali saja.)
+4. Klik "Deploy" -> "New deployment" -> pilih jenis "Web app":
+   - Execute as      : Me
+   - Who has access  : Anyone
+5. Klik "Deploy", lalu SALIN URL Web App yang berakhiran "/exec".
+
+LANGKAH 2 — UPLOAD KE DOMAIN ANDA
+1. Upload file ZIP ini ke folder public_html (atau subdomain) di cPanel/hosting.
+2. Klik kanan -> Extract (pastikan index.html & .htaccess berada di root folder domain).
+3. Buka alamat domain Anda di browser.
+
+LANGKAH 3 — HUBUNGKAN DOMAIN KE GOOGLE SPREADSHEET
+Ada 2 cara mudah (pilih salah satu):
+- CARA MUDAH (Langsung dari layar Login):
+  Klik tombol "⚙ Hubungkan Google Spreadsheet" di bawah tombol Login,
+  tempel URL "/exec" Anda, lalu klik "Tes & Simpan".
+  Status langsung berubah hijau: "● Mode Live: Terhubung ke Google Spreadsheet".
+- CARA PERMANEN (Untuk semua perangkat otomatis):
+  Buka index.html di editor, cari baris:
+    const DEFAULT_GAS_API_URL = "";
+  Isi dengan URL "/exec" Anda di dalam tanda kutip, lalu simpan.
+
+AKUN LOGIN DEFAULT:
+- Admin      : admin      / dkpg2027
+- Operator   : operator   / op2027
+- Operator 1 : operator1  / op12027
+- Operator 2 : operator2  / op22027
